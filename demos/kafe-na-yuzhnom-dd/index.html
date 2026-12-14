@@ -1,0 +1,1635 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кафе «На Южном» — мангал, восточная кухня, домики и банкеты в Димитровграде</title>
+  <meta
+    name="description"
+    content="Кафе «На Южном» в Димитровграде (Мулловское шоссе, 31Б). Шашлык и блюда на углях, шурпа, лагман, плов, манты, венские вафли, уютные домики для компаний, банкеты и доставка по городу."
+  />
+
+  <!-- Open Graph для красивого превью в ВК, WhatsApp и Telegram -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Кафе «На Южном» — Димитровград, Мулловское шоссе, 31Б" />
+  <meta
+    property="og:description"
+    content="Блюда на мангале, восточная и домашняя кухня, отдельные домики для компаний, проведение праздников и доставка. Пн–Чт, Вс 11:00–23:00, Пт–Сб до 00:00."
+  />
+
+  <!-- Структурированные данные LocalBusiness / Restaurant (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Кафе «На Южном»",
+    "servesCuisine": ["Восточная кухня", "Кавказская кухня", "Русская кухня", "Мангал"],
+    "description": "Кафе в Димитровграде на Мулловском шоссе, 31Б: шашлык на углях, плов, лагман, шурпа, манты, салаты, венские вафли, отдельные домики для компаний, банкеты и доставка.",
+    "telephone": "+79959393222",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Димитровград",
+      "addressRegion": "Ульяновская область",
+      "streetAddress": "Мулловское шоссе, 31Б (у АЗС «Роснефть»)",
+      "postalCode": "433502",
+      "addressCountry": "RU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 54.219084,
+      "longitude": 49.555221
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Sunday"],
+        "opens": "11:00",
+        "closes": "23:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Friday", "Saturday"],
+        "opens": "11:00",
+        "closes": "23:59"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.3",
+      "reviewCount": "30"
+    },
+    "sameAs": [
+      "https://vk.com/public208938583"
+    ]
+  }
+  </script>
+
+  <!-- 100% автономный локальный CSS без зарубежных CDN (работает в РФ без VPN) -->
+  <style>
+    :root {
+      --bg-cream: #FCF7F0;
+      --bg-sand: #F4E9DC;
+      --bg-white: #FFFFFF;
+      --bg-roast: #261610;
+      --bg-roast-soft: #362018;
+      --bg-spice: #FBE9DF;
+      --bg-olive: #EEF4EC;
+      --ink-main: #261610;
+      --ink-muted: #5F4A40;
+      --ink-soft: #826C61;
+      --accent-fire: #B94822;
+      --accent-fire-dark: #973717;
+      --accent-gold: #C88A22;
+      --accent-vk: #0077FF;
+      --accent-vk-dark: #005FD1;
+      --accent-olive: #356642;
+      --border-soft: rgba(38, 22, 16, 0.11);
+      --border-strong: rgba(38, 22, 16, 0.20);
+      --shadow-sm: 0 4px 18px rgba(38, 22, 16, 0.05);
+      --shadow-md: 0 14px 34px rgba(38, 22, 16, 0.09);
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-xl: 28px;
+      --radius-pill: 999px;
+      --font-serif: Georgia, "Times New Roman", Cambria, serif;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--ink-main);
+      background-color: var(--bg-cream);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+    }
+
+    h1, h2, h3, h4, p, ul, dl, dd, dt {
+      margin: 0;
+    }
+
+    ul {
+      padding: 0;
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Шапка */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(252, 247, 240, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--accent-fire), #DC7633);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      box-shadow: 0 6px 14px rgba(185, 72, 34, 0.25);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--ink-main);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .nav-links a {
+      transition: color 0.16s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-fire);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    /* Кнопки */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      border-radius: var(--radius-md);
+      border: 1.5px solid transparent;
+      transition: transform 0.14s ease, background-color 0.16s ease, border-color 0.16s ease;
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-sm {
+      padding: 9px 14px;
+      font-size: 13px;
+      border-radius: var(--radius-pill);
+    }
+
+    .btn-lg {
+      padding: 14px 20px;
+      font-size: 15px;
+      border-radius: 14px;
+    }
+
+    .btn-primary {
+      background: var(--accent-fire);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(185, 72, 34, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-fire-dark);
+    }
+
+    .btn-vk {
+      background: var(--accent-vk);
+      color: #FFFFFF;
+      box-shadow: 0 8px 18px rgba(0, 119, 255, 0.20);
+    }
+
+    .btn-vk:hover {
+      background: var(--accent-vk-dark);
+    }
+
+    .btn-outline {
+      background: #FFFFFF;
+      color: var(--ink-main);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-fire);
+      color: var(--accent-fire-dark);
+      background: var(--bg-spice);
+    }
+
+    .btn-light {
+      background: #FCF7F0;
+      color: var(--ink-main);
+    }
+
+    .btn-light:hover {
+      background: #FFFFFF;
+    }
+
+    .btn-header-vk {
+      display: none;
+    }
+
+    /* Первый экран (Hero) */
+    .hero {
+      position: relative;
+      padding: 28px 0 46px;
+      overflow: hidden;
+    }
+
+    .hero-glow {
+      position: absolute;
+      width: 390px;
+      height: 390px;
+      top: -140px;
+      right: -110px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(185, 72, 34, 0.14) 0%, rgba(185, 72, 34, 0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      background: #FFFFFF;
+      border: 1px solid rgba(185, 72, 34, 0.25);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-main);
+      box-shadow: var(--shadow-sm);
+      white-space: nowrap;
+    }
+
+    .hero-badge .star {
+      color: var(--accent-gold);
+    }
+
+    .hero-badge .sep {
+      color: rgba(38, 22, 16, 0.28);
+    }
+
+    .hero-title {
+      margin-top: 16px;
+      font-family: var(--font-serif);
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.14;
+      letter-spacing: -0.015em;
+      color: var(--ink-main);
+    }
+
+    .hero-title .accent {
+      color: var(--accent-fire);
+      font-style: italic;
+    }
+
+    .hero-lead {
+      margin-top: 14px;
+      font-size: 15.5px;
+      color: var(--ink-muted);
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      margin-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hero-meta-grid {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .meta-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 14px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .meta-icon {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .meta-icon.fire  { background: var(--bg-spice); color: var(--accent-fire-dark); }
+    .meta-icon.olive { background: var(--bg-olive); color: var(--accent-olive); }
+
+    .meta-k {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-soft);
+    }
+
+    .meta-v {
+      margin-top: 2px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink-main);
+    }
+
+    /* Визуальная карточка Hero (иллюстрация-плейсхолдер под фото блюд и домиков) */
+    .hero-visual {
+      background: linear-gradient(155deg, #F5E6D8 0%, #EFE2D3 100%);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-xl);
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hero-art-box {
+      background: rgba(255, 255, 255, 0.90);
+      border: 1px dashed rgba(38, 22, 16, 0.20);
+      border-radius: 20px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .hero-art-svg {
+      width: 100%;
+      max-width: 330px;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    .photo-note {
+      margin-top: 10px;
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-cream);
+      border: 1px solid var(--border-soft);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .hero-highlights {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .highlight-tile {
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: 16px;
+      padding: 12px 13px;
+    }
+
+    .highlight-title {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--ink-main);
+    }
+
+    .highlight-sub {
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.35;
+    }
+
+    /* Секции */
+    .section {
+      padding: 48px 0;
+    }
+
+    .section-white {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-fire);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: 27px;
+      font-weight: 700;
+      line-height: 1.18;
+      color: var(--ink-main);
+    }
+
+    .section-desc {
+      font-size: 15px;
+      color: var(--ink-muted);
+      max-width: 640px;
+    }
+
+    /* Фильтр меню */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .filter-btn {
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid var(--border-soft);
+      background: #FFFFFF;
+      color: var(--ink-muted);
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent-fire);
+      color: var(--ink-main);
+    }
+
+    .filter-btn.is-active {
+      background: var(--bg-roast);
+      border-color: var(--bg-roast);
+      color: #FCF7F0;
+    }
+
+    /* Карточки меню */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+
+    .service-card {
+      background: var(--bg-cream);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-card.is-hidden {
+      display: none;
+    }
+
+    .service-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .service-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .tone-fire  { background: var(--bg-spice); color: var(--accent-fire-dark); }
+    .tone-sand  { background: var(--bg-sand);  color: var(--ink-main); }
+    .tone-olive { background: var(--bg-olive); color: var(--accent-olive); }
+
+    .service-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      color: var(--ink-muted);
+    }
+
+    .service-title {
+      margin-top: 14px;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink-main);
+    }
+
+    .service-text {
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .service-footer {
+      padding-top: 13px;
+      border-top: 1px dashed var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .price-note {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+
+    .card-link {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent-fire-dark);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .card-link:hover {
+      text-decoration: underline;
+    }
+
+    .price-banner {
+      margin-top: 18px;
+      padding: 15px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-spice);
+      border: 1px solid rgba(185, 72, 34, 0.24);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--ink-main);
+    }
+
+    .price-banner .btn {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    /* Атмосфера, домики и банкеты */
+    .facts-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .fact-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .fact-badge {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .fact-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--ink-main);
+    }
+
+    .fact-desc {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .cta-box {
+      margin-top: 28px;
+      background: linear-gradient(135deg, #261610 0%, #442519 100%);
+      color: #FCF7F0;
+      border-radius: var(--radius-xl);
+      padding: 24px 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .cta-pill {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(252, 247, 240, 0.14);
+      color: #F7CFA5;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .cta-title {
+      margin-top: 10px;
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.22;
+    }
+
+    .cta-text {
+      margin-top: 8px;
+      font-size: 14.5px;
+      color: rgba(252, 247, 240, 0.84);
+      max-width: 560px;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background: var(--bg-cream);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 16px 18px;
+      background: transparent;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-main);
+    }
+
+    .faq-chevron {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      color: var(--accent-fire);
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.is-open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 18px 16px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .faq-item.is-open .faq-panel {
+      display: block;
+    }
+
+    /* Контакты и Яндекс Карта */
+    .contacts-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .contacts-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-xl);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .contact-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-row dt {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-soft);
+    }
+
+    .contact-row dd {
+      margin-top: 3px;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink-main);
+    }
+
+    .contact-sub {
+      display: block;
+      margin-top: 2px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .phones-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-top: 4px;
+    }
+
+    .phone-primary {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--accent-fire-dark);
+      text-decoration: underline;
+      text-decoration-color: rgba(185, 72, 34, 0.36);
+      text-underline-offset: 4px;
+    }
+
+    .phone-extra {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-main);
+    }
+
+    .phone-extra:hover {
+      color: var(--accent-fire-dark);
+    }
+
+    .contact-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .map-card {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-sand);
+      min-height: 330px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+    }
+
+    .map-frame {
+      width: 100%;
+      min-height: 330px;
+      border: 0;
+      display: block;
+    }
+
+    /* Футер */
+    .site-footer {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-soft);
+      padding: 24px 0 32px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .demo-pill {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-cream);
+      border: 1px solid var(--border-soft);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+
+    /* Планшет и Десктоп */
+    @media (min-width: 640px) {
+      .container {
+        padding: 0 24px;
+      }
+
+      .btn-header-vk {
+        display: inline-flex;
+      }
+
+      .hero-title {
+        font-size: 42px;
+      }
+
+      .hero-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .hero-meta-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .facts-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .price-banner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .cta-box {
+        padding: 32px;
+      }
+
+      .cta-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .hero {
+        padding: 50px 0 66px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.12fr 0.88fr;
+        gap: 40px;
+      }
+
+      .hero-title {
+        font-size: 48px;
+      }
+
+      .section {
+        padding: 68px 0;
+      }
+
+      .section-title {
+        font-size: 34px;
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+
+      .facts-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .cta-box {
+        grid-template-columns: 1.32fr 0.68fr;
+        padding: 38px 42px;
+      }
+
+      .cta-actions {
+        flex-direction: column;
+      }
+
+      .contacts-grid {
+        grid-template-columns: 0.94fr 1.06fr;
+        gap: 22px;
+      }
+
+      .map-card, .map-frame {
+        min-height: 440px;
+      }
+
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Шапка -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Кафе На Южном — наверх">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2c1.5 2.5 4 4.5 4 8a4 4 0 1 1-8 0c0-3.5 2.5-5.5 4-8z"></path>
+            <path d="M5 20h14"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">«На Южном»</span>
+          <span class="brand-sub">Кафе • Димитровград</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Навигация по сайту">
+        <a href="#menu">Меню</a>
+        <a href="#houses">Домики и банкеты</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты и карта</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://vk.com/public208938583"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-sm btn-outline btn-header-vk"
+        >
+          Группа ВК
+        </a>
+        <a href="tel:+79959393222" class="btn btn-sm btn-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Позвонить</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран (Hero) -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="star">★ 4.3</span>
+            <span class="sep">•</span>
+            <span>Яндекс Карты</span>
+            <span class="sep">•</span>
+            <span>Домики и мангал</span>
+          </div>
+
+          <h1 class="hero-title">
+            Горячий мангал, <span class="accent">восточная кухня</span> и&nbsp;уютные домики
+          </h1>
+
+          <p class="hero-lead">
+            Кафе «На Южном» в Димитровграде на Мулловском шоссе, 31Б: сочный шашлык и люля на углях, шурпа, лагман, плов, венские вафли, отдельные домики для компаний, банкеты и доставка по городу.
+          </p>
+
+          <!-- Прямые кнопки связи без форм ПДн (152-ФЗ) -->
+          <div class="hero-actions">
+            <a href="tel:+79959393222" class="btn btn-lg btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>Бронь: <span style="white-space: nowrap;">+7 (995) 939-32-22</span></span>
+            </a>
+
+            <a
+              href="https://vk.com/public208938583"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-lg btn-vk"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"/>
+              </svg>
+              <span>Группа ВКонтакте</span>
+            </a>
+          </div>
+
+          <div class="hero-meta-grid">
+            <div class="meta-card">
+              <span class="meta-icon fire" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <div class="meta-k">Адрес кафе</div>
+                <div class="meta-v">Мулловское шоссе, 31Б (у АЗС «Роснефть»)</div>
+              </div>
+            </div>
+
+            <div class="meta-card">
+              <span class="meta-icon olive" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </span>
+              <div>
+                <div class="meta-k">Режим работы</div>
+                <div class="meta-v">Пн–Чт, Вс 11:00–23:00 • Пт–Сб 11:00–00:00</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Правый визуальный блок (TODO: заменить на реальные фото блюд и уютных домиков клиента) -->
+        <div class="hero-visual">
+          <div class="hero-art-box">
+            <!-- TODO: заменить на реальные фото клиента -->
+            <svg class="hero-art-svg" viewBox="0 0 340 205" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Иллюстрация горячих блюд на углях и восточной кухни">
+              <rect x="8" y="10" width="324" height="185" rx="18" fill="#FFFDF9" stroke="#E8D8C8" stroke-width="2"/>
+              <!-- Ароматный пар -->
+              <path d="M126 68 Q120 52 128 38" stroke="#C88A22" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M170 62 Q164 44 172 30" stroke="#B94822" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M214 68 Q208 52 216 38" stroke="#C88A22" stroke-width="2.6" stroke-linecap="round"/>
+
+              <!-- Восточная пиала / казан -->
+              <path d="M84 96 H256 C252 146 218 166 170 166 C122 166 88 146 84 96 Z" fill="#261610" stroke="#B94822" stroke-width="2.5"/>
+              <ellipse cx="170" cy="96" rx="86" ry="16" fill="#FBE9DF" stroke="#B94822" stroke-width="2.2"/>
+              <!-- Содержимое: мясо, зелень, овощи -->
+              <circle cx="136" cy="95" r="9" fill="#B94822"/>
+              <circle cx="164" cy="92" r="10" fill="#973717"/>
+              <circle cx="194" cy="96" r="9" fill="#B94822"/>
+              <circle cx="218" cy="95" r="6" fill="#C88A22"/>
+              <circle cx="116" cy="96" r="5" fill="#356642"/>
+              <circle cx="180" cy="100" r="5" fill="#356642"/>
+              <circle cx="150" cy="101" r="4.5" fill="#C88A22"/>
+
+              <!-- Орнамент и подставка -->
+              <path d="M108 128 Q139 140 170 128 Q201 140 232 128" stroke="#F7CFA5" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+              <rect x="132" y="166" width="76" height="10" rx="5" fill="#973717"/>
+            </svg>
+            <div class="photo-note">Место для реальных фото блюд с мангала и домиков</div>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-tile">
+              <div class="highlight-title">Отдельные домики</div>
+              <div class="highlight-sub">Уютно для семейных ужинов и небольших компаний</div>
+            </div>
+            <div class="highlight-tile">
+              <div class="highlight-title">Банкеты и доставка</div>
+              <div class="highlight-sub">Праздники «под ключ» и горячая еда по городу</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Меню кафе -->
+    <section id="menu" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Кухня и мангал</span>
+          <h2 class="section-title">Популярные разделы меню</h2>
+          <p class="section-desc">
+            Готовим восточные, кавказские и домашние блюда на заказ — можно поужинать в зале или домике, забрать навынос или заказать доставку.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Фильтр разделов меню">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Всё меню</button>
+          <button type="button" class="filter-btn" data-filter="grill" role="tab" aria-selected="false">Мангал и восток</button>
+          <button type="button" class="filter-btn" data-filter="light" role="tab" aria-selected="false">Салаты, шаурма и вафли</button>
+          <button type="button" class="filter-btn" data-filter="events" role="tab" aria-selected="false">Домики и банкеты</button>
+        </div>
+
+        <div class="cards-grid" id="services-grid">
+          <article class="service-card" data-category="grill">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-fire" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2c1.5 2.5 4 4.5 4 8a4 4 0 1 1-8 0c0-3.5 2.5-5.5 4-8z"></path>
+                    <path d="M5 20h14"></path>
+                  </svg>
+                </span>
+                <span class="service-tag">На углях</span>
+              </div>
+              <h3 class="service-title">Шашлык и мангал-меню</h3>
+              <p class="service-text">
+                Шашлык из свинины, индейки и телятины, сочный люля-кебаб, крылышки, стейки, картофель на углях, шампиньоны и овощи гриль.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Актуальные цены уточняйте при заказе</span>
+              <a href="tel:+79959393222" class="card-link">Заказать по телефону →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="grill">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-sand" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 12h16"></path>
+                    <path d="M6 12a6 6 0 0 0 12 0"></path>
+                    <path d="M9 18h6"></path>
+                    <path d="M10 6v2"></path>
+                    <path d="M14 5v3"></path>
+                  </svg>
+                </span>
+                <span class="service-tag">Восточная кухня</span>
+              </div>
+              <h3 class="service-title">Плов, шурпа, лагман и манты</h3>
+              <p class="service-text">
+                Сытные горячие блюда восточной и домашней кухни — ароматный плов, наваристая шурпа, лагман и домашние манты.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">В зале, навынос или с доставкой</span>
+              <a href="https://vk.com/public208938583" target="_blank" rel="noopener noreferrer" class="card-link">Смотреть новости в ВК →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="light">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-olive" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M8 12h8"></path>
+                    <path d="M12 8v8"></path>
+                  </svg>
+                </span>
+                <span class="service-tag">Салаты и перекус</span>
+              </div>
+              <h3 class="service-title">Салаты, нарезки и шаурма</h3>
+              <p class="service-text">
+                Тёплый салат с сёмгой и яйцом пашот, руккола с телятиной, праздничные нарезки и сытная шаурма (в том числе с картофелем фри).
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Пример блока — подставим полный прайс</span>
+              <a href="tel:+79959393222" class="card-link">Уточнить наличие →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="light">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-fire" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+                    <line x1="4" y1="10" x2="20" y2="10"></line>
+                    <line x1="4" y1="15" x2="20" y2="15"></line>
+                    <line x1="10" y1="4" x2="10" y2="20"></line>
+                    <line x1="15" y1="4" x2="15" y2="20"></line>
+                  </svg>
+                </span>
+                <span class="service-tag">К чаю и на завтрак</span>
+              </div>
+              <h3 class="service-title">Венские вафли и десерты</h3>
+              <p class="service-text">
+                Сладкие венские вафли с мороженым, сытные вафли с авокадо, креветками и форелью, восточная пахлава и ароматный чай.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Свежая подача к столу</span>
+              <a href="https://vk.com/public208938583" target="_blank" rel="noopener noreferrer" class="card-link">Узнать в ВК →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="events">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-olive" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path>
+                    <path d="M9 21v-7h6v7"></path>
+                  </svg>
+                </span>
+                <span class="service-tag">Для компаний</span>
+              </div>
+              <h3 class="service-title">Отдельные уютные домики</h3>
+              <p class="service-text">
+                Уединённые домики на территории кафе — удобно собраться семьёй или компанией друзей в спокойной обстановке.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Рекомендуем бронировать заранее</span>
+              <a href="tel:+79959393222" class="card-link">Забронировать домик →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="events">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-sand" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                  </svg>
+                </span>
+                <span class="service-tag">Праздники</span>
+              </div>
+              <h3 class="service-title">Банкеты и праздники «под ключ»</h3>
+              <p class="service-text">
+                Проведение свадеб, юбилеев, корпоративов и детских праздников: зал, банкетное меню, оформление, ведущие и живой вокал по согласованию.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Условия и даты уточняйте у администратора</span>
+              <a href="tel:+79959393222" class="card-link">Обсудить банкет →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="price-banner">
+          <div>
+            <strong>Пример блока — сюда можно поставить ваше актуальное меню с ценами</strong> и реальные фотографии блюд и залов.
+          </div>
+          <a href="https://vk.com/public208938583" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+            Группа ВК
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Почему гости выбирают нас -->
+    <section id="houses" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Атмосфера и сервис</span>
+          <h2 class="section-title">Уютно посидеть или заказать горячую доставку</h2>
+        </div>
+
+        <div class="facts-grid">
+          <div class="fact-card">
+            <span class="fact-badge tone-fire">На углях</span>
+            <h3 class="fact-title">Сытная кухня</h3>
+            <p class="fact-desc">Гости особенно отмечают мясные блюда с мангала, наваристый лагман, шурпу и свежую выпечку.</p>
+          </div>
+
+          <div class="fact-card">
+            <span class="fact-badge tone-olive">Уединение</span>
+            <h3 class="fact-title">Отдельные домики</h3>
+            <p class="fact-desc">Можно забронировать отдельный домик для своей компании, чтобы спокойно пообщаться без шума общего зала.</p>
+          </div>
+
+          <div class="fact-card">
+            <span class="fact-badge tone-sand">Доставка</span>
+            <h3 class="fact-title">Привезём по городу</h3>
+            <p class="fact-desc">Доставка горячего шашлыка и блюд восточной кухни по Димитровграду — удобно оформить по телефону.</p>
+          </div>
+
+          <div class="fact-card">
+            <span class="fact-badge tone-fire">Удобный заезд</span>
+            <h3 class="fact-title">Рядом автокомплекс</h3>
+            <p class="fact-desc">Просторная парковка у Мулловского шоссе — удобно пообедать, пока машину обслуживают на соседней мойке или СТО.</p>
+          </div>
+        </div>
+
+        <div class="cta-box">
+          <div>
+            <span class="cta-pill">Свадьба, юбилей или вечер в домике</span>
+            <h3 class="cta-title">Планируете праздник или хотите заказать доставку?</h3>
+            <p class="cta-text">
+              Позвоните администратору или напишите в группу ВКонтакте — подскажем свободные домики, даты для банкета и соберём заказ с мангала к нужному времени.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a href="tel:+79959393222" class="btn btn-lg btn-primary">
+              +7 (995) 939-32-22
+            </a>
+            <a href="https://vk.com/public208938583" target="_blank" rel="noopener noreferrer" class="btn btn-lg btn-light">
+              Написать в группу ВК
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Частые вопросы -->
+    <section id="faq" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Перед визитом</span>
+          <h2 class="section-title">Частые вопросы гостей</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Нужно ли бронировать домик заранее?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              В пятницу, субботу и праздничные дни отдельные домики пользуются большим спросом — лучше позвонить заранее по номеру +7 (995) 939-32-22, чтобы закрепить удобное время.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Как заказать доставку или блюда навынос?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              Позвоните по телефону кафе — администратор подскажет актуальное меню, время приготовления на мангале и условия доставки по вашему адресу в Димитровграде.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Можно ли провести у вас банкет, юбилей или корпоратив?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              Да, проводим свадьбы, юбилеи, корпоративы и детские праздники. Доступна помощь с организацией программы, ведущими, вокалом и оформлением — подробности уточняйте по телефону или в группе ВК.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты и Яндекс Карта -->
+    <section id="contacts" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Контакты и проезд</span>
+          <h2 class="section-title">Адрес, телефоны и карта</h2>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contacts-card">
+            <dl class="contact-rows">
+              <div class="contact-row">
+                <dt>Адрес кафе</dt>
+                <dd>
+                  г. Димитровград, Мулловское шоссе, 31Б
+                  <span class="contact-sub">Ориентир: у АЗС «Роснефть», территория автокомплекса «На Южном»</span>
+                </dd>
+              </div>
+
+              <div class="contact-row">
+                <dt>График работы</dt>
+                <dd>
+                  Пн–Чт, Вс: 11:00–23:00
+                  <span class="contact-sub">Пт–Сб: 11:00–00:00</span>
+                </dd>
+              </div>
+
+              <div class="contact-row">
+                <dt>Телефоны (бронь, банкеты, доставка)</dt>
+                <dd>
+                  <div class="phones-list">
+                    <a href="tel:+79959393222" class="phone-primary">+7 (995) 939-32-22</a>
+                    <a href="tel:+79041953828" class="phone-extra">+7 (904) 195-38-28</a>
+                    <a href="tel:+79021238947" class="phone-extra">+7 (902) 123-89-47</a>
+                    <a href="tel:+78423591256" class="phone-extra">+7 (84235) 9-12-56</a>
+                  </div>
+                </dd>
+              </div>
+
+              <div class="contact-row">
+                <dt>Официальная группа ВКонтакте</dt>
+                <dd>
+                  <a href="https://vk.com/public208938583" target="_blank" rel="noopener noreferrer" class="card-link">
+                    vk.com/public208938583 →
+                  </a>
+                </dd>
+              </div>
+            </dl>
+
+            <div class="contact-btns">
+              <a href="tel:+79959393222" class="btn btn-lg btn-primary">
+                Позвонить в кафе
+              </a>
+              <a
+                href="https://vk.com/public208938583"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-lg btn-vk"
+              >
+                Открыть группу ВКонтакте
+              </a>
+              <a
+                href="https://yandex.ru/maps/?rtext=~54.219084,49.555221"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-lg btn-outline"
+              >
+                Построить маршрут в Яндекс Картах
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              class="map-frame"
+              title="Кафе На Южном на Яндекс Картах"
+              src="https://yandex.ru/map-widget/v1/?ll=49.555221%2C54.219084&z=16&pt=49.555221%2C54.219084%2Cpm2rdm"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Кафе «На Южном»</strong> • г. Димитровград, Мулловское шоссе, 31Б
+      </div>
+      <div class="footer-links">
+        <a href="../avtokompleks-na-yuzhnom-dd/" class="card-link">Автокомплекс «На Южном» →</a>
+        <span class="demo-pill">Демонстрационный прототип сайта</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Минимум vanilla JS: фильтр меню и аккордеон вопросов -->
+  <script>
+    (function () {
+      var filterButtons = document.querySelectorAll(".filter-btn");
+      var serviceCards = document.querySelectorAll(".service-card");
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var selected = btn.getAttribute("data-filter");
+          filterButtons.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          serviceCards.forEach(function (card) {
+            var cat = card.getAttribute("data-category");
+            var show = selected === "all" || cat === selected;
+            card.classList.toggle("is-hidden", !show);
+          });
+        });
+      });
+
+      var faqTriggers = document.querySelectorAll(".faq-trigger");
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          var item = trigger.closest(".faq-item");
+          var isOpen = item.classList.contains("is-open");
+
+          document.querySelectorAll(".faq-item").forEach(function (el) {
+            el.classList.remove("is-open");
+            var t = el.querySelector(".faq-trigger");
+            if (t) t.setAttribute("aria-expanded", "false");
+          });
+
+          if (!isOpen) {
+            item.classList.add("is-open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
