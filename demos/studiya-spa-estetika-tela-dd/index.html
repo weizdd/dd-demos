@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Студия СПА «Эстетика тела» — массаж, SPA и сертификаты в Димитровграде</title>
+  <meta
+    name="description"
+    content="Студия СПА «Эстетика тела» в Димитровграде (ул. Строителей, 21А, ФОК «Победа», 3 этаж). Все виды массажа, комплексные SPA-программы, кедровая бочка, ИК-сауна, коррекция фигуры, уход за лицом и подарочные сертификаты."
+  />
+
+  <!-- Open Graph для красивого превью в ВК и мессенджерах -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Студия СПА «Эстетика тела» — массаж и SPA в Димитровграде" />
+  <meta
+    property="og:description"
+    content="ФОК «Победа», ул. Строителей, 21А (3 этаж). Массаж, SPA-программы, кедровая бочка, уход за лицом, онлайн-запись YCLIENTS и подарочные сертификаты."
+  />
+
+  <!-- Структурированные данные DaySpa / HealthAndBeautyBusiness (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DaySpa",
+    "name": "Студия СПА «Эстетика тела»",
+    "description": "Студия СПА и массажа в Димитровграде: все виды массажа, SPA-программы, коррекция фигуры, уход за лицом, кедровая бочка, ИК-сауна и подарочные сертификаты.",
+    "telephone": "+79276340074",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Димитровград",
+      "addressRegion": "Ульяновская область",
+      "streetAddress": "ул. Строителей, 21А, ФОК «Победа», 3 этаж",
+      "addressCountry": "RU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 54.237853,
+      "longitude": 49.575847
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "reviewCount": "35"
+    },
+    "sameAs": [
+      "https://vk.com/massagedd",
+      "https://n904039.yclients.ru/",
+      "https://max.ru/id730292740826_bot?start=b_R61klLjYdg"
+    ]
+  }
+  </script>
+
+  <!-- 100% автономный локальный CSS без зарубежных CDN (работает в РФ без VPN) -->
+  <style>
+    :root {
+      --bg-canvas: #FAF7F3;
+      --bg-champagne: #F1EAE0;
+      --bg-sage: #EAEFE9;
+      --bg-white: #FFFFFF;
+      --bg-olive: #232C26;
+      --bg-olive-soft: #313E36;
+      --ink-main: #232A25;
+      --ink-muted: #5A625C;
+      --ink-soft: #7A827C;
+      --accent-rosewood: #9B5647;
+      --accent-rosewood-dark: #7E4134;
+      --accent-sage: #446652;
+      --accent-vk: #0077FF;
+      --accent-vk-dark: #005FD1;
+      --accent-max: #5B3DF5;
+      --accent-max-dark: #4529D4;
+      --border-soft: rgba(35, 42, 37, 0.10);
+      --border-strong: rgba(35, 42, 37, 0.18);
+      --shadow-sm: 0 4px 18px rgba(35, 44, 38, 0.05);
+      --shadow-md: 0 14px 34px rgba(35, 44, 38, 0.09);
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-xl: 28px;
+      --radius-pill: 999px;
+      --font-serif: Georgia, "Times New Roman", Cambria, serif;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--ink-main);
+      background-color: var(--bg-canvas);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; cursor: pointer; }
+    h1, h2, h3, h4, p, ul { margin: 0; }
+    ul { padding: 0; list-style: none; }
+
+    .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 18px; }
+
+    /* Шапка */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 247, 243, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 68px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, var(--accent-sage), var(--accent-rosewood));
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(155, 86, 71, 0.22);
+    }
+    .brand-text { min-width: 0; }
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.04rem;
+      font-weight: 700;
+      line-height: 1.15;
+      white-space: nowrap;
+      color: var(--ink-main);
+    }
+    .brand-sub {
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+    .header-nav a:hover { color: var(--accent-rosewood); }
+    .header-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+    /* Кнопки */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: transform 0.16s ease, background-color 0.16s ease;
+      text-align: center;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--accent-rosewood);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(155, 86, 71, 0.24);
+    }
+    .btn-primary:hover { background: var(--accent-rosewood-dark); }
+    .btn-sage {
+      background: var(--accent-sage);
+      color: #FFFFFF;
+      box-shadow: 0 8px 18px rgba(68, 102, 82, 0.22);
+    }
+    .btn-sage:hover { background: #355241; }
+    .btn-vk {
+      background: var(--accent-vk);
+      color: #FFFFFF;
+      box-shadow: 0 8px 18px rgba(0, 119, 255, 0.22);
+    }
+    .btn-vk:hover { background: var(--accent-vk-dark); }
+    .btn-max {
+      background: var(--accent-max);
+      color: #FFFFFF;
+      box-shadow: 0 8px 18px rgba(91, 61, 245, 0.22);
+    }
+    .btn-max:hover { background: var(--accent-max-dark); }
+    .btn-outline {
+      background: var(--bg-white);
+      color: var(--ink-main);
+      border-color: var(--border-strong);
+    }
+    .btn-outline:hover { border-color: var(--accent-rosewood); color: var(--accent-rosewood); }
+    .btn-sm { padding: 9px 14px; font-size: 0.85rem; }
+    .btn-lg { padding: 14px 22px; font-size: 0.96rem; }
+    .btn.btn-header-vk { display: none; }
+
+    /* Первый экран */
+    .hero {
+      padding: 28px 0 44px;
+      background:
+        radial-gradient(circle at 86% 14%, rgba(155, 86, 71, 0.11), transparent 46%),
+        radial-gradient(circle at 12% 84%, rgba(68, 102, 82, 0.11), transparent 46%),
+        var(--bg-canvas);
+    }
+    .hero-grid { display: grid; gap: 24px; align-items: center; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-sage);
+      color: var(--accent-sage);
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid rgba(68, 102, 82, 0.20);
+      margin-bottom: 14px;
+      white-space: nowrap;
+    }
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      margin-bottom: 14px;
+    }
+    .hero-title span { color: var(--accent-rosewood); }
+    .hero-lead {
+      font-size: 1rem;
+      color: var(--ink-muted);
+      margin-bottom: 20px;
+      max-width: 560px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .hero-actions .btn { flex: 1 1 auto; }
+    .hero-meta {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-soft);
+    }
+    .meta-item { display: flex; align-items: flex-start; gap: 10px; font-size: 0.88rem; color: var(--ink-muted); }
+    .meta-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-rosewood);
+      flex-shrink: 0;
+    }
+    .meta-item strong { display: block; color: var(--ink-main); font-size: 0.9rem; }
+
+    /* Карточка Hero */
+    .hero-card {
+      background: linear-gradient(155deg, var(--bg-olive) 0%, var(--bg-olive-soft) 100%);
+      color: #FAF7F3;
+      border-radius: var(--radius-xl);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(155, 86, 71, 0.30), transparent 68%);
+      top: -70px;
+      right: -70px;
+      pointer-events: none;
+    }
+    .hero-card-eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #E7C3B8;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .hero-card-title { font-family: var(--font-serif); font-size: 1.45rem; line-height: 1.24; margin-bottom: 14px; }
+    .hero-card-list { display: grid; gap: 10px; margin-bottom: 18px; }
+    .hero-card-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: rgba(250, 247, 243, 0.92);
+    }
+    .check-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(231, 195, 184, 0.22);
+      color: #F4DCD4;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .hero-card-foot {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .stat-pill { background: rgba(255, 255, 255, 0.08); border-radius: var(--radius-md); padding: 10px 12px; }
+    .stat-pill strong { display: block; font-size: 1.05rem; color: #FFFFFF; }
+    .stat-pill span { font-size: 0.76rem; color: rgba(250, 247, 243, 0.76); }
+
+    /* Секции */
+    .section { padding: 52px 0; }
+    .section-soft {
+      background: var(--bg-champagne);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .section-head { margin-bottom: 26px; }
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-sage);
+      margin-bottom: 8px;
+    }
+    .section-title { font-family: var(--font-serif); font-size: 1.65rem; line-height: 1.2; margin-bottom: 10px; }
+    .section-desc { font-size: 0.96rem; color: var(--ink-muted); max-width: 640px; }
+
+    /* Фильтры */
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .filter-tab {
+      padding: 9px 15px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-white);
+      color: var(--ink-muted);
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    .filter-tab.is-active, .filter-tab:hover {
+      background: var(--bg-olive);
+      color: #FFFFFF;
+      border-color: var(--bg-olive);
+    }
+
+    /* Услуги */
+    .services-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .service-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .service-card[hidden] { display: none; }
+    .service-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .service-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      background: var(--bg-sage);
+      color: var(--accent-sage);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .service-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-champagne);
+      color: var(--accent-rosewood-dark);
+    }
+    .service-card h3 { font-size: 1.08rem; line-height: 1.3; margin-bottom: 8px; }
+    .service-card p { font-size: 0.9rem; color: var(--ink-muted); }
+    .service-footer {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-soft);
+    }
+    .service-price { font-size: 0.84rem; font-weight: 600; color: var(--ink-soft); }
+    .service-link { font-size: 0.88rem; font-weight: 700; color: var(--accent-rosewood); }
+    .service-link:hover { text-decoration: underline; }
+
+    .price-banner {
+      margin-top: 22px;
+      padding: 18px 20px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-white);
+      border: 1px solid var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .price-banner p { font-size: 0.92rem; color: var(--ink-muted); }
+    .price-banner strong { color: var(--ink-main); }
+    .price-banner .btn { flex-shrink: 0; white-space: nowrap; }
+
+    /* Факты */
+    .facts-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .fact-card {
+      background: var(--bg-white);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+    }
+    .fact-num {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--accent-rosewood);
+      margin-bottom: 6px;
+    }
+    .fact-card h3 { font-size: 1rem; margin-bottom: 6px; }
+    .fact-card p { font-size: 0.89rem; color: var(--ink-muted); }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 10px; }
+    .faq-item {
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 16px 18px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--ink-main);
+    }
+    .faq-plus {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--bg-sage);
+      color: var(--accent-sage);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 700;
+      transition: transform 0.2s ease;
+    }
+    .faq-trigger[aria-expanded="true"] .faq-plus { transform: rotate(45deg); }
+    .faq-panel { padding: 0 18px 16px; font-size: 0.91rem; color: var(--ink-muted); }
+    .faq-panel[hidden] { display: none; }
+
+    /* Контакты и карта */
+    .contacts-grid { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: stretch; }
+    .contact-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-xl);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .contact-row { padding-bottom: 14px; border-bottom: 1px solid var(--border-soft); }
+    .contact-row:last-of-type { border-bottom: 0; padding-bottom: 0; }
+    .contact-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-soft);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .contact-value { font-size: 1rem; font-weight: 600; color: var(--ink-main); }
+    .phones-stack { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: baseline; }
+    .contact-phone-big {
+      display: inline-block;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--accent-rosewood);
+      white-space: nowrap;
+    }
+    .contact-phone-city {
+      display: inline-block;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent-sage);
+      white-space: nowrap;
+    }
+    .contact-note { font-size: 0.84rem; color: var(--ink-muted); margin-top: 4px; }
+    .contact-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+    .contact-buttons .btn { flex: 1 1 140px; }
+
+    .map-wrap {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-sage);
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+    .map-frame { width: 100%; flex: 1 1 280px; min-height: 280px; border: 0; }
+    .map-foot {
+      padding: 12px 16px;
+      background: var(--bg-white);
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    /* Футер */
+    .site-footer {
+      background: var(--bg-olive);
+      color: rgba(250, 247, 243, 0.84);
+      padding: 28px 0;
+      font-size: 0.85rem;
+    }
+    .footer-inner { display: flex; flex-direction: column; gap: 10px; }
+    .footer-demo { color: rgba(250, 247, 243, 0.62); font-size: 0.8rem; }
+
+    @media (min-width: 720px) {
+      .hero { padding: 48px 0 64px; }
+      .hero-title { font-size: 2.6rem; }
+      .hero-meta { grid-template-columns: repeat(2, 1fr); }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .facts-grid { grid-template-columns: repeat(2, 1fr); }
+      .price-banner { flex-direction: row; align-items: center; justify-content: space-between; }
+      .btn.btn-header-vk { display: inline-flex; }
+      .footer-inner { flex-direction: row; align-items: center; justify-content: space-between; }
+    }
+    @media (min-width: 980px) {
+      .header-nav { display: flex; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; gap: 36px; }
+      .hero-title { font-size: 3rem; }
+      .services-grid { grid-template-columns: repeat(3, 1fr); }
+      .facts-grid { grid-template-columns: repeat(4, 1fr); }
+      .contacts-grid { grid-template-columns: 0.92fr 1.08fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22c4-4 8-7.5 8-12a8 8 0 0 0-16 0c0 4.5 4 8 8 12Z"/>
+            <path d="M12 10v6"/>
+            <path d="M9 13l3-2 3 2"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Эстетика тела</span>
+          <span class="brand-sub">СПА • Димитровград</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Навигация">
+        <a href="#services">Процедуры</a>
+        <a href="#why">О студии</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-vk btn-sm btn-header-vk" href="https://vk.com/massagedd" target="_blank" rel="noopener noreferrer">Группа ВК</a>
+        <a class="btn btn-primary btn-sm" href="https://n904039.yclients.ru/" target="_blank" rel="noopener noreferrer">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">★ 4.7 • ФОК «Победа», 3 этаж • Димитровград</div>
+          <h1 class="hero-title">Студия СПА <span>«Эстетика тела»</span> — время для здоровья и отдыха</h1>
+          <p class="hero-lead">
+            Все виды массажа, комплексные SPA-программы, кедровая бочка, ИК-сауна, коррекция фигуры, уход за лицом и подарочные сертификаты на ул. Строителей, 21А.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="https://n904039.yclients.ru/" target="_blank" rel="noopener noreferrer">
+              Онлайн-запись YCLIENTS
+            </a>
+            <a class="btn btn-vk btn-lg" href="https://vk.com/massagedd" target="_blank" rel="noopener noreferrer">
+              Группа ВК
+            </a>
+            <a class="btn btn-outline btn-lg" href="tel:+79276340074">
+              <span style="white-space: nowrap;">+7 (927) 634-00-74</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <strong>ул. Строителей, 21А (3 этаж)</strong>
+                ФОК «Победа», Западный район
+              </div>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <strong>4-00-74 / +7 (927) 634-00-74</strong>
+                Предварительная запись по телефону или онлайн
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TODO: заменить декоративную карточку на реальные фото интерьеров и SPA-кабинетов клиента -->
+        <aside class="hero-card" aria-label="Направления студии СПА">
+          <span class="hero-card-eyebrow">Студия СПА • ФОК «Победа»</span>
+          <h2 class="hero-card-title">Спокойная атмосфера, забота о теле и восстановление сил</h2>
+          <ul class="hero-card-list">
+            <li><span class="check-dot">✓</span> Удобная онлайн-запись через YCLIENTS без звонков</li>
+            <li><span class="check-dot">✓</span> Чат-бот в MAX для быстрых ответов на вопросы</li>
+            <li><span class="check-dot">✓</span> Бумажные и электронные подарочные сертификаты</li>
+            <li><span class="check-dot">✓</span> Кедровая бочка, ИК-сауна, массаж и уход за лицом</li>
+          </ul>
+          <div class="hero-card-foot">
+            <div class="stat-pill">
+              <strong>YCLIENTS</strong>
+              <span>Выбор времени онлайн</span>
+            </div>
+            <div class="stat-pill">
+              <strong>Сертификаты</strong>
+              <span>На сумму или программу</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Меню процедур</span>
+          <h2 class="section-title">Услуги студии «Эстетика тела»</h2>
+          <p class="section-desc">
+            Выберите категорию процедур. Актуальные цены и свободные окна удобно смотреть прямо в онлайн-записи YCLIENTS.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Категории процедур">
+          <button class="filter-tab is-active" type="button" data-filter="all">Все направления</button>
+          <button class="filter-tab" type="button" data-filter="massage">Массаж</button>
+          <button class="filter-tab" type="button" data-filter="spa">SPA и термо</button>
+          <button class="filter-tab" type="button" data-filter="face">Лицо и фигура</button>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-category="massage">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0"/><path d="M14 10V4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+                </span>
+                <span class="service-tag">Массаж</span>
+              </div>
+              <h3>Все виды массажа</h3>
+              <p>Общий, спортивный, расслабляющий, массаж спины, ног и шейно-воротниковой зоны — снятие зажимов и усталости.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Прайс и окна в YCLIENTS</span>
+              <a class="service-link" href="https://n904039.yclients.ru/" target="_blank" rel="noopener noreferrer">Выбрать время онлайн →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="spa">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                </span>
+                <span class="service-tag">SPA</span>
+              </div>
+              <h3>Комплексные SPA-программы</h3>
+              <p>Многоэтапные ритуалы релакса и ухода за кожей: скрабирование, обёртывания, прогрев и расслабляющий массаж.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Уточняйте в онлайн-записи</span>
+              <a class="service-link" href="https://n904039.yclients.ru/" target="_blank" rel="noopener noreferrer">Посмотреть программы →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="spa">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                </span>
+                <span class="service-tag">Термо</span>
+              </div>
+              <h3>Кедровая бочка и ИК-сауна</h3>
+              <p>Мягкий прогрев тела перед массажем или отдельной процедурой — расслабление мышц и ощущение лёгкости.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Уточняйте при записи</span>
+              <a class="service-link" href="https://vk.com/massagedd" target="_blank" rel="noopener noreferrer">Узнать подробнее в ВК →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="face massage">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 10h.01"/><path d="M15 10h.01"/><path d="M9.5 15a3.5 3.5 0 0 0 5 0"/></svg>
+                </span>
+                <span class="service-tag">Лицо</span>
+              </div>
+              <h3>Уход за лицом и массаж лица</h3>
+              <p>Бережное очищение, пилинги, маски и массаж лица для свежего тона и расслабления мимических мышц.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Уточняйте в YCLIENTS</span>
+              <a class="service-link" href="https://n904039.yclients.ru/" target="_blank" rel="noopener noreferrer">Записаться онлайн →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="face">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.91 5.89H20l-4.95 3.6 1.89 5.82L12 14.72l-4.94 3.59 1.89-5.82L4 8.89h6.09z"/></svg>
+                </span>
+                <span class="service-tag">Фигура</span>
+              </div>
+              <h3>Коррекция фигуры</h3>
+              <p>Ручные и аппаратные методики моделирования силуэта, антицеллюлитный массаж и уход за тонусом кожи.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Курсом или разово</span>
+              <a class="service-link" href="tel:+79276340074">Посоветоваться со студией →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="spa">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+                </span>
+                <span class="service-tag">Подарок</span>
+              </div>
+              <h3>Подарочные сертификаты</h3>
+              <p>Бумажные и электронные сертификаты на любую сумму или конкретную SPA-программу для близких и коллег.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Оформление в студии или онлайн</span>
+              <a class="service-link" href="https://vk.com/massagedd" target="_blank" rel="noopener noreferrer">Заказать сертификат в ВК →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="price-banner">
+          <p>
+            <strong>Онлайн-запись уже работает:</strong> можно выбрать процедуру, мастера и удобное время напрямую через YCLIENTS или задать вопрос чат-боту в MAX.
+          </p>
+          <a class="btn btn-primary" href="https://n904039.yclients.ru/" target="_blank" rel="noopener noreferrer">Открыть YCLIENTS</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="why">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">О студии</span>
+          <h2 class="section-title">Удобство на каждом шаге</h2>
+        </div>
+
+        <div class="facts-grid">
+          <div class="fact-card">
+            <div class="fact-num">YCLIENTS</div>
+            <h3>Запись в 2 клика</h3>
+            <p>Актуальное расписание и выбор процедур онлайн в любое время суток.</p>
+          </div>
+          <div class="fact-card">
+            <div class="fact-num">MAX-бот</div>
+            <h3>Быстрые ответы</h3>
+            <p>Официальный чат-бот студии в MAX подскажет детали по процедурам и записи.</p>
+          </div>
+          <div class="fact-card">
+            <div class="fact-num">ФОК «Победа»</div>
+            <h3>Понятный ориентир</h3>
+            <p>ул. Строителей, 21А (3 этаж) — удобно добираться в Западном районе.</p>
+          </div>
+          <div class="fact-card">
+            <div class="fact-num">Подарки</div>
+            <h3>Электронные сертификаты</h3>
+            <p>Удобно подарить SPA-уход, даже если нужно оформить подарок день в день.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Частые вопросы</span>
+          <h2 class="section-title">Перед первым визитом</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Как записаться на массаж или SPA-программу?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              Записаться можно онлайн через YCLIENTS (кнопка в шапке и на странице), по телефонам +7 (927) 634-00-74 и 4-00-74, а также через группу ВК vk.com/massagedd.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Можно ли купить подарочный сертификат без приезда в студию?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              Да, студия оформляет как красивые бумажные, так и электронные подарочные сертификаты. Напишите в ВК или позвоните администратору.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Где именно внутри ФОК «Победа» находится студия?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              Адрес: ул. Строителей, 21А, ФОК «Победа», 3 этаж. При посещении действует предварительная запись.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Контакты и карта</span>
+          <h2 class="section-title">Ждём вас в студии «Эстетика тела»</h2>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <div class="contact-row">
+              <div class="contact-label">Телефоны для записи (из группы ВК)</div>
+              <div class="phones-stack">
+                <a class="contact-phone-big" href="tel:+79276340074">+7 (927) 634-00-74</a>
+                <a class="contact-phone-city" href="tel:+78423540074">городской 4-00-74</a>
+              </div>
+              <p class="contact-note">Предварительная запись по телефону или через YCLIENTS.</p>
+            </div>
+            <div class="contact-row">
+              <div class="contact-label">Адрес</div>
+              <div class="contact-value">г. Димитровград, ул. Строителей, 21А</div>
+              <p class="contact-note">ФОК «Победа», 3 этаж (район Рыба-парка)</p>
+            </div>
+            <div class="contact-row">
+              <div class="contact-label">Онлайн-запись и бот</div>
+              <div class="contact-value">YCLIENTS и чат-бот в MAX</div>
+              <p class="contact-note">Режим работы и свободные окна видны в онлайн-записи</p>
+            </div>
+            <div class="contact-buttons">
+              <a class="btn btn-primary" href="https://n904039.yclients.ru/" target="_blank" rel="noopener noreferrer">Запись YCLIENTS</a>
+              <a class="btn btn-vk" href="https://vk.com/massagedd" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+              <a class="btn btn-max" href="https://max.ru/id730292740826_bot?start=b_R61klLjYdg" target="_blank" rel="noopener noreferrer">Бот в MAX</a>
+              <a class="btn btn-sage" href="tel:+79276340074">Позвонить</a>
+            </div>
+          </div>
+
+          <div class="map-wrap">
+            <iframe
+              class="map-frame"
+              title="Студия СПА Эстетика тела на Яндекс Картах"
+              src="https://yandex.ru/map-widget/v1/?ll=49.575847%2C54.237853&z=16&pt=49.575847,54.237853,pm2rdm"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <div class="map-foot">
+              <span>ул. Строителей, 21А (ФОК «Победа», 3 эт.)</span>
+              <a class="btn btn-outline btn-sm" href="https://yandex.ru/maps/?pt=49.575847,54.237853&z=16&l=map" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Студия СПА «Эстетика тела»</strong> • Димитровград, ул. Строителей, 21А (ФОК «Победа», 3 эт.)</div>
+      <div class="footer-demo">Демонстрационный прототип сайта • контакты и YCLIENTS сверены с группой ВК</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.filter-tab');
+      var cards = document.querySelectorAll('.service-card');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-filter');
+          tabs.forEach(function (t) { t.classList.remove('is-active'); });
+          tab.classList.add('is-active');
+          cards.forEach(function (card) {
+            var cats = (card.getAttribute('data-category') || '').split(' ');
+            card.hidden = filter !== 'all' && cats.indexOf(filter) === -1;
+          });
+        });
+      });
+
+      var triggers = document.querySelectorAll('.faq-trigger');
+      triggers.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+          var panel = btn.nextElementSibling;
+          if (panel) panel.hidden = expanded;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Олимп-Хаус — дома с баней, банный чан и беседки в Димитровграде</title>
+  <meta
+    name="description"
+    content="Комплекс отдыха «Олимп-Хаус» в Димитровграде (СТ «Олимпийский», 34). Аренда домов с баней на дровах, большой банный чан, тёплые беседки до 20 человек и мангальные зоны."
+  />
+
+  <!-- Open Graph для красивого превью в ВК и мессенджерах -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Олимп-Хаус — баня, чан и дома для отдыха в Димитровграде" />
+  <meta
+    property="og:description"
+    content="Дома с баней, вместительный банный чан и беседки до 20 человек в СТ «Олимпийский», 34. Отдых семьёй и компанией, праздники и дни рождения."
+  />
+
+  <!-- Структурированные данные LocalBusiness / LodgingBusiness (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "Олимп-Хаус — дома с баней и банный чан",
+    "description": "Комплекс загородного отдыха в Димитровграде: дома с баней на дровах, вместительный банный чан, беседки до 20 человек с мангальными зонами.",
+    "telephone": "+79176122390",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Димитровград",
+      "addressRegion": "Ульяновская область",
+      "streetAddress": "СТ Олимпийский, 34",
+      "addressCountry": "RU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 54.221895,
+      "longitude": 49.663136
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.3",
+      "reviewCount": "120"
+    },
+    "sameAs": [
+      "https://vk.com/olimphous"
+    ]
+  }
+  </script>
+
+  <!-- 100% автономный локальный CSS без зарубежных CDN (работает в РФ без VPN) -->
+  <style>
+    :root {
+      --bg-canvas: #FBF8F3;
+      --bg-sand: #F1E9DC;
+      --bg-pine-soft: #EAF0EB;
+      --bg-white: #FFFFFF;
+      --bg-wood: #1B2820;
+      --bg-wood-soft: #273A2F;
+      --ink-main: #1E2721;
+      --ink-muted: #58605A;
+      --ink-soft: #78807A;
+      --accent-amber: #B45309;
+      --accent-amber-dark: #92400E;
+      --accent-pine: #2F5D46;
+      --accent-vk: #0077FF;
+      --accent-vk-dark: #005FD1;
+      --border-soft: rgba(30, 39, 33, 0.10);
+      --border-strong: rgba(30, 39, 33, 0.18);
+      --shadow-sm: 0 4px 18px rgba(27, 40, 32, 0.06);
+      --shadow-md: 0 14px 36px rgba(27, 40, 32, 0.11);
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-xl: 28px;
+      --radius-pill: 999px;
+      --font-serif: Georgia, "Times New Roman", Cambria, serif;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--ink-main);
+      background-color: var(--bg-canvas);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; cursor: pointer; }
+    h1, h2, h3, h4, p, ul { margin: 0; }
+    ul { padding: 0; list-style: none; }
+
+    .container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 18px; }
+
+    /* Шапка */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(251, 248, 243, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 68px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, var(--accent-pine), var(--accent-amber));
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(47, 93, 70, 0.25);
+    }
+    .brand-text { min-width: 0; }
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.06rem;
+      font-weight: 700;
+      line-height: 1.15;
+      white-space: nowrap;
+      color: var(--ink-main);
+    }
+    .brand-sub {
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+    .header-nav {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+    .header-nav a:hover { color: var(--accent-amber); }
+    .header-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+    /* Кнопки */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.92rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: transform 0.16s ease, background-color 0.16s ease;
+      text-align: center;
+      line-height: 1.25;
+      white-space: nowrap;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--accent-amber);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(180, 83, 9, 0.26);
+    }
+    .btn-primary:hover { background: var(--accent-amber-dark); }
+    .btn-vk {
+      background: var(--accent-vk);
+      color: #FFFFFF;
+      box-shadow: 0 8px 18px rgba(0, 119, 255, 0.22);
+    }
+    .btn-vk:hover { background: var(--accent-vk-dark); }
+    .btn-outline {
+      background: var(--bg-white);
+      color: var(--ink-main);
+      border-color: var(--border-strong);
+    }
+    .btn-outline:hover { border-color: var(--accent-pine); color: var(--accent-pine); }
+    .btn-sm { padding: 9px 14px; font-size: 0.85rem; }
+    .btn-lg { padding: 14px 22px; font-size: 0.96rem; }
+    .btn.btn-header-vk { display: none; }
+
+    /* Первый экран */
+    .hero {
+      padding: 28px 0 44px;
+      background:
+        radial-gradient(circle at 86% 14%, rgba(180, 83, 9, 0.12), transparent 45%),
+        radial-gradient(circle at 12% 86%, rgba(47, 93, 70, 0.12), transparent 46%),
+        var(--bg-canvas);
+    }
+    .hero-grid { display: grid; gap: 24px; align-items: center; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-pine-soft);
+      color: var(--accent-pine);
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid rgba(47, 93, 70, 0.20);
+      margin-bottom: 14px;
+      white-space: nowrap;
+    }
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      margin-bottom: 14px;
+    }
+    .hero-title span { color: var(--accent-amber); }
+    .hero-lead {
+      font-size: 1rem;
+      color: var(--ink-muted);
+      margin-bottom: 20px;
+      max-width: 560px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .hero-actions .btn { flex: 1 1 auto; }
+    .hero-meta {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-soft);
+    }
+    .meta-item { display: flex; align-items: flex-start; gap: 10px; font-size: 0.88rem; color: var(--ink-muted); }
+    .meta-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-amber);
+      flex-shrink: 0;
+    }
+    .meta-item strong { display: block; color: var(--ink-main); font-size: 0.9rem; }
+
+    /* Карточка Hero */
+    .hero-card {
+      background: linear-gradient(155deg, var(--bg-wood) 0%, var(--bg-wood-soft) 100%);
+      color: #FBF8F3;
+      border-radius: var(--radius-xl);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-card::after {
+      content: "";
+      position: absolute;
+      width: 230px;
+      height: 230px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(217, 119, 6, 0.30), transparent 68%);
+      top: -80px;
+      right: -70px;
+      pointer-events: none;
+    }
+    .hero-card-eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #F6C88F;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .hero-card-title { font-family: var(--font-serif); font-size: 1.45rem; line-height: 1.24; margin-bottom: 14px; }
+    .hero-card-list { display: grid; gap: 10px; margin-bottom: 18px; }
+    .hero-card-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: rgba(251, 248, 243, 0.92);
+    }
+    .check-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(246, 200, 143, 0.22);
+      color: #FDE2BE;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .hero-card-foot {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .stat-pill { background: rgba(255, 255, 255, 0.08); border-radius: var(--radius-md); padding: 10px 12px; }
+    .stat-pill strong { display: block; font-size: 1.05rem; color: #FFFFFF; }
+    .stat-pill span { font-size: 0.76rem; color: rgba(251, 248, 243, 0.76); }
+
+    /* Секции */
+    .section { padding: 52px 0; }
+    .section-soft {
+      background: var(--bg-sand);
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .section-head { margin-bottom: 26px; }
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-pine);
+      margin-bottom: 8px;
+    }
+    .section-title { font-family: var(--font-serif); font-size: 1.65rem; line-height: 1.2; margin-bottom: 10px; }
+    .section-desc { font-size: 0.96rem; color: var(--ink-muted); max-width: 640px; }
+
+    /* Фильтры */
+    .filter-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .filter-tab {
+      padding: 9px 15px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-white);
+      color: var(--ink-muted);
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: all 0.15s ease;
+    }
+    .filter-tab.is-active, .filter-tab:hover {
+      background: var(--bg-wood);
+      color: #FFFFFF;
+      border-color: var(--bg-wood);
+    }
+
+    /* Форматы отдыха */
+    .services-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .service-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .service-card[hidden] { display: none; }
+    .service-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+    .service-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      background: var(--bg-pine-soft);
+      color: var(--accent-pine);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .service-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-sand);
+      color: var(--accent-amber-dark);
+    }
+    .service-card h3 { font-size: 1.08rem; line-height: 1.3; margin-bottom: 8px; }
+    .service-card p { font-size: 0.9rem; color: var(--ink-muted); }
+    .service-footer {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border-soft);
+    }
+    .service-price { font-size: 0.84rem; font-weight: 600; color: var(--ink-soft); }
+    .service-link { font-size: 0.88rem; font-weight: 700; color: var(--accent-amber); }
+    .service-link:hover { text-decoration: underline; }
+
+    .price-banner {
+      margin-top: 22px;
+      padding: 18px 20px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-white);
+      border: 1px solid var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .price-banner p { font-size: 0.92rem; color: var(--ink-muted); }
+    .price-banner strong { color: var(--ink-main); }
+    .price-banner .btn { flex-shrink: 0; white-space: nowrap; }
+
+    /* Удобства */
+    .facts-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .fact-card {
+      background: var(--bg-white);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+    }
+    .fact-num {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--accent-amber);
+      margin-bottom: 6px;
+    }
+    .fact-card h3 { font-size: 1rem; margin-bottom: 6px; }
+    .fact-card p { font-size: 0.89rem; color: var(--ink-muted); }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 10px; }
+    .faq-item {
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+    .faq-trigger {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 16px 18px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--ink-main);
+    }
+    .faq-plus {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--bg-pine-soft);
+      color: var(--accent-pine);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 700;
+      transition: transform 0.2s ease;
+    }
+    .faq-trigger[aria-expanded="true"] .faq-plus { transform: rotate(45deg); }
+    .faq-panel { padding: 0 18px 16px; font-size: 0.91rem; color: var(--ink-muted); }
+    .faq-panel[hidden] { display: none; }
+
+    /* Контакты и карта */
+    .contacts-grid { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: stretch; }
+    .contact-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-xl);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .contact-row { padding-bottom: 14px; border-bottom: 1px solid var(--border-soft); }
+    .contact-row:last-of-type { border-bottom: 0; padding-bottom: 0; }
+    .contact-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-soft);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .contact-value { font-size: 1rem; font-weight: 600; color: var(--ink-main); }
+    .contact-phone-big {
+      display: inline-block;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent-amber);
+      white-space: nowrap;
+    }
+    .contact-note { font-size: 0.84rem; color: var(--ink-muted); margin-top: 4px; }
+    .contact-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+    .contact-buttons .btn { flex: 1 1 160px; }
+
+    .map-wrap {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-pine-soft);
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+    .map-frame { width: 100%; flex: 1 1 280px; min-height: 280px; border: 0; }
+    .map-foot {
+      padding: 12px 16px;
+      background: var(--bg-white);
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    /* Футер */
+    .site-footer {
+      background: var(--bg-wood);
+      color: rgba(251, 248, 243, 0.84);
+      padding: 28px 0;
+      font-size: 0.85rem;
+    }
+    .footer-inner { display: flex; flex-direction: column; gap: 10px; }
+    .footer-demo { color: rgba(251, 248, 243, 0.62); font-size: 0.8rem; }
+
+    @media (min-width: 720px) {
+      .hero { padding: 48px 0 64px; }
+      .hero-title { font-size: 2.6rem; }
+      .hero-meta { grid-template-columns: repeat(2, 1fr); }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .facts-grid { grid-template-columns: repeat(2, 1fr); }
+      .price-banner { flex-direction: row; align-items: center; justify-content: space-between; }
+      .btn.btn-header-vk { display: inline-flex; }
+      .footer-inner { flex-direction: row; align-items: center; justify-content: space-between; }
+    }
+    @media (min-width: 980px) {
+      .header-nav { display: flex; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; gap: 36px; }
+      .hero-title { font-size: 3rem; }
+      .services-grid { grid-template-columns: repeat(3, 1fr); }
+      .facts-grid { grid-template-columns: repeat(4, 1fr); }
+      .contacts-grid { grid-template-columns: 0.92fr 1.08fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 12h4l-3 6h14l-3-6h4L12 2z"/>
+            <line x1="12" y1="18" x2="12" y2="22"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Олимп-Хаус</span>
+          <span class="brand-sub">Бани и чан • Димитровград</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Навигация">
+        <a href="#formats">Форматы отдыха</a>
+        <a href="#why">Удобства</a>
+        <a href="#faq">Бронирование</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-vk btn-sm btn-header-vk" href="https://vk.com/olimphous" target="_blank" rel="noopener noreferrer">Группа ВК</a>
+        <a class="btn btn-primary btn-sm" href="tel:+79176122390">Позвонить</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">★ 4.3 • 120+ отзывов • СТ Олимпийский, 34</div>
+          <h1 class="hero-title">Дома с баней, <span>банный чан</span> и беседки для отдыха</h1>
+          <p class="hero-lead">
+            Комплекс отдыха «Олимп-Хаус» в Димитровграде: загородные дачи с баней на дровах, вместительный банный чан и беседки до 20 человек с мангальной зоной для выходных, встреч и праздников.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="tel:+79176122390">
+              Забронировать • <span style="white-space: nowrap;">+7 (917) 612-23-90</span>
+            </a>
+            <a class="btn btn-vk btn-lg" href="https://vk.com/olimphous" target="_blank" rel="noopener noreferrer">
+              Написать в ВК
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <strong>СТ «Олимпийский», 34</strong>
+                Удобный заезд в черте Димитровграда
+              </div>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <div>
+                <strong>По бронированию</strong>
+                Заезд с 14:00, выезд до 11:30 (уточняйте по даче)
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TODO: заменить декоративную карточку на реальные фото дач, бани и чана из группы ВК -->
+        <aside class="hero-card" aria-label="Что ждёт на территории">
+          <span class="hero-card-eyebrow">Отдых в «Олимп-Хаус»</span>
+          <h2 class="hero-card-title">Всё для тёплых выходных на природе</h2>
+          <ul class="hero-card-list">
+            <li><span class="check-dot">✓</span> Уютные дома-дачи с баней на дровах</li>
+            <li><span class="check-dot">✓</span> Большой вместительный банный чан под открытым небом</li>
+            <li><span class="check-dot">✓</span> Беседки до 20 человек с мангалом и казаном</li>
+            <li><span class="check-dot">✓</span> Техника для отдыха: холодильник, чайник, микроволновка</li>
+          </ul>
+          <div class="hero-card-foot">
+            <div class="stat-pill">
+              <strong>До 20 чел.</strong>
+              <span>Беседки для компаний</span>
+            </div>
+            <div class="stat-pill">
+              <strong>120+</strong>
+              <span>Отзывов на Яндекс Картах</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="formats">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Варианты отдыха</span>
+          <h2 class="section-title">Выберите формат под вашу компанию</h2>
+          <p class="section-desc">
+            Свободные даты, условия аренды и актуальный прайс на будни и выходные уточняйте по телефону или в сообщениях группы ВК.
+          </p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Форматы отдыха">
+          <button class="filter-tab is-active" type="button" data-filter="all">Все варианты</button>
+          <button class="filter-tab" type="button" data-filter="houses">Дома и дачи</button>
+          <button class="filter-tab" type="button" data-filter="banya">Баня и чан</button>
+          <button class="filter-tab" type="button" data-filter="party">Беседки и праздники</button>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-category="houses banya">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </span>
+                <span class="service-tag">Посуточно</span>
+              </div>
+              <h3>Дома с баней на дровах</h3>
+              <p>Отдельные загородные дачи для семьи и компании: баня, зона отдыха, необходимая бытовая техника и закрытая территория.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Уточняйте по датам</span>
+              <a class="service-link" href="tel:+79176122390">Узнать свободные даты →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="banya">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+                </span>
+                <span class="service-tag">Хит</span>
+              </div>
+              <h3>Большой банный чан</h3>
+              <p>Вместительный горячий чан на свежем воздухе — расслабляющий отдых в любое время года после парной.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Уточняйте при бронировании</span>
+              <a class="service-link" href="https://vk.com/olimphous" target="_blank" rel="noopener noreferrer">Посмотреть фото в ВК →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="party">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                <span class="service-tag">До 20 человек</span>
+              </div>
+              <h3>Беседки для компаний</h3>
+              <p>Просторные беседки с тёплым помещением и мангальной зоной для дней рождения, корпоративов и встреч друзей.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Уточняйте по количеству гостей</span>
+              <a class="service-link" href="tel:+79176122390">Забронировать по телефону →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="party houses">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4"/><path d="M4.93 10.93l2.83 2.83"/><path d="M2 18h20"/><path d="M19.07 10.93l-2.83 2.83"/><path d="M16 18a4 4 0 0 0-8 0"/></svg>
+                </span>
+                <span class="service-tag">Барбекю</span>
+              </div>
+              <h3>Мангальная зона и казан</h3>
+              <p>Оборудованное место для шашлыка, плова и ужина на свежем воздухе прямо рядом с домом и беседкой.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Входит в формат отдыха</span>
+              <a class="service-link" href="https://vk.com/olimphous" target="_blank" rel="noopener noreferrer">Уточнить комплектацию →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="houses party">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                </span>
+                <span class="service-tag">События</span>
+              </div>
+              <h3>Дни рождения и семейные выходные</h3>
+              <p>Удобный формат, чтобы собрать близких без лишней суеты — и попариться, и посидеть за общим столом.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Подберём дачу под число гостей</span>
+              <a class="service-link" href="tel:+79176122390">Позвонить администратору →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="houses">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </span>
+                <span class="service-tag">Фото и новости</span>
+              </div>
+              <h3>Актуальные фото дач и свободные даты</h3>
+              <p>Все свежие фото интерьеров, чана и свободных окон на ближайшие выходные публикуются в официальной группе ВК.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-price">Прямая связь без посредников</span>
+              <a class="service-link" href="https://vk.com/olimphous" target="_blank" rel="noopener noreferrer">Перейти в ВК →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="price-banner">
+          <p>
+            <strong>Пример блока — сюда легко добавить фото каждой дачи, банного чана и тарифы на будни/выходные.</strong>
+            Сейчас актуальные цены и свободные дни лучше уточнять по телефону +7 (917) 612-23-90.
+          </p>
+          <a class="btn btn-vk" href="https://vk.com/olimphous" target="_blank" rel="noopener noreferrer">Открыть группу ВК</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="why">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">На территории</span>
+          <h2 class="section-title">Что уже продумано для гостей</h2>
+        </div>
+
+        <div class="facts-grid">
+          <div class="fact-card">
+            <div class="fact-num">Баня + чан</div>
+            <h3>Жаркая парная и чан</h3>
+            <p>Сочетание бани на дровах и вместительного горячего чана на улице.</p>
+          </div>
+          <div class="fact-card">
+            <div class="fact-num">До 20 чел.</div>
+            <h3>Простор для компании</h3>
+            <p>Беседки и мангальные зоны с казаном подходят и для семьи, и для праздника.</p>
+          </div>
+          <div class="fact-card">
+            <div class="fact-num">Быт</div>
+            <h3>Всё под рукой</h3>
+            <p>На дачах предусмотрены холодильник, чайник, микроволновка и зона отдыха.</p>
+          </div>
+          <div class="fact-card">
+            <div class="fact-num">Рядом</div>
+            <h3>В Димитровграде</h3>
+            <p>СТ «Олимпийский», 34 — не нужно ехать далеко за город, удобно добраться на такси или авто.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Частые вопросы</span>
+          <h2 class="section-title">Как забронировать отдых</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Во сколько заезд и выезд при суточной аренде?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              Стандартное время для дачи — заезд с 14:00, выезд до 11:30. Точные условия по выбранному дому или беседке уточняйте при звонке.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Как проверить, свободна ли нужная дата?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              Быстрее всего позвонить по телефону +7 (917) 612-23-90 или написать в сообщения группы ВКонтакте vk.com/olimphous.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Можно ли приехать компанией до 20 человек?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              Да, на территории есть беседки вместимостью до 20 человек с мангальной зоной — уточните количество гостей при бронировании, чтобы подобрать лучший вариант.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Контакты и проезд</span>
+          <h2 class="section-title">Забронировать дом, баню или чан</h2>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-card">
+            <div class="contact-row">
+              <div class="contact-label">Телефон для бронирования</div>
+              <a class="contact-phone-big" href="tel:+79176122390">+7 (917) 612-23-90</a>
+              <p class="contact-note">Уточняйте свободные даты, подготовку бани и растопку чана заранее.</p>
+            </div>
+            <div class="contact-row">
+              <div class="contact-label">Адрес</div>
+              <div class="contact-value">г. Димитровград, СТ «Олимпийский», 34</div>
+              <p class="contact-note">Удобный подъезд • маршрут строится прямо в Яндекс Картах</p>
+            </div>
+            <div class="contact-row">
+              <div class="contact-label">Режим работы</div>
+              <div class="contact-value">По предварительному бронированию</div>
+              <p class="contact-note">Ориентировочный заезд с 14:00, выезд до 11:30</p>
+            </div>
+            <div class="contact-buttons">
+              <a class="btn btn-primary" href="tel:+79176122390">Позвонить</a>
+              <a class="btn btn-vk" href="https://vk.com/olimphous" target="_blank" rel="noopener noreferrer">Группа ВК</a>
+            </div>
+          </div>
+
+          <div class="map-wrap">
+            <iframe
+              class="map-frame"
+              title="Олимп-Хаус на Яндекс Картах"
+              src="https://yandex.ru/map-widget/v1/?ll=49.663136%2C54.221895&z=15&pt=49.663136,54.221895,pm2rdm"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <div class="map-foot">
+              <span>СТ «Олимпийский», 34, Димитровград</span>
+              <a class="btn btn-outline btn-sm" href="https://yandex.ru/maps/?pt=49.663136,54.221895&z=15&l=map" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Олимп-Хаус</strong> • Димитровград, СТ «Олимпийский», 34</div>
+      <div class="footer-demo">Демонстрационный прототип сайта • контакты сверены с официальной группой ВК</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.filter-tab');
+      var cards = document.querySelectorAll('.service-card');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-filter');
+          tabs.forEach(function (t) { t.classList.remove('is-active'); });
+          tab.classList.add('is-active');
+          cards.forEach(function (card) {
+            var cats = (card.getAttribute('data-category') || '').split(' ');
+            card.hidden = filter !== 'all' && cats.indexOf(filter) === -1;
+          });
+        });
+      });
+
+      var triggers = document.querySelectorAll('.faq-trigger');
+      triggers.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var expanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!expanded));
+          var panel = btn.nextElementSibling;
+          if (panel) panel.hidden = expanded;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
