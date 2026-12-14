@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Салон цветов «Элит Флора» — букеты и доставка 24/7 в Димитровграде</title>
+  <meta name="description" content="Круглосуточные салоны цветов «Элит Флора» в Димитровграде: ул. Куйбышева, 194 и ул. Мориса Тореза, 2Е. Свежие букеты, композиции в коробках, фотоотчёт и доставка 24/7." />
+
+  <!-- Open Graph для красивого превью в ВК и мессенджерах -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="«Элит Флора» — доставка цветов 24/7 в Димитровграде" />
+  <meta property="og:description" content="Два круглосуточных салона: ул. Куйбышева, 194 и ул. Мориса Тореза, 2Е. Свежие букеты, онлайн-согласование и доставка в день заказа." />
+  <meta property="og:locale" content="ru_RU" />
+
+  <!-- 100% локальный собранный CSS без cdn.tailwindcss.com и зарубежных CDN (работает в РФ без VPN) -->
+  <link rel="stylesheet" href="./styles.css" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #FBF8F5;
+      color: #1E332B;
+      overflow-x: hidden;
+    }
+    .filter-tab[aria-pressed="true"],
+    .branch-tab[aria-pressed="true"] {
+      background-color: #1E332B;
+      color: #FBF8F5;
+      border-color: #1E332B;
+    }
+  </style>
+
+  <!-- JSON-LD микроразметка Florist / LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Florist",
+    "name": "Салон цветов «Элит Флора»",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Димитровград",
+      "addressRegion": "Ульяновская область",
+      "streetAddress": "ул. Куйбышева, 194",
+      "addressCountry": "RU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 54.217373,
+      "longitude": 49.621216
+    },
+    "telephone": "+79378753899",
+    "openingHours": "Mo-Su 00:00-23:59",
+    "sameAs": [
+      "https://vk.com/elitfloradd",
+      "https://vk.com/irinasimtcova",
+      "https://t.me/ElitFloradd",
+      "https://t.me/ElitfloraMorisaToreza"
+    ]
+  }
+  </script>
+</head>
+<body class="font-sans antialiased selection:bg-bloom/20 selection:text-forest">
+
+  <!-- Шапка -->
+  <header class="sticky top-0 z-30 border-b border-forest/10 bg-petal/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-forest text-petal shadow-sm" aria-hidden="true">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22V12"></path>
+            <path d="M12 12C12 7.5 15.5 4 20 4c0 4.5-3.5 8-8 8Z"></path>
+            <path d="M12 14C12 9.5 8.5 6 4 6c0 4.5 3.5 8 8 8Z"></path>
+          </svg>
+        </span>
+        <div>
+          <span class="block font-serif text-lg font-bold leading-none text-forest sm:text-xl">Элит Флора</span>
+          <span class="mt-0.5 block text-[11px] font-medium text-moss">Цветы 24/7 · Димитровград</span>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-semibold text-moss md:flex" aria-label="Навигация по странице">
+        <a href="#catalog" class="transition hover:text-forest">Букеты</a>
+        <a href="#about" class="transition hover:text-forest">О салоне</a>
+        <a href="#branches" class="transition hover:text-forest">Филиалы 24/7</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a
+          href="https://vk.com/elitfloradd"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden rounded-full border border-forest/15 bg-white px-4 py-2 text-xs font-bold text-forest transition hover:border-forest/35 hover:bg-sagebg sm:inline-flex"
+        >
+          ВКонтакте
+        </a>
+        <a
+          href="tel:+79378753899"
+          class="inline-flex items-center gap-1.5 rounded-full bg-forest px-4 py-2 text-xs font-bold text-petal transition hover:bg-bloom sm:text-sm"
+        >
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Позвонить</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран (Hero) -->
+    <section class="relative overflow-hidden pb-14 pt-8 sm:pb-20 sm:pt-14">
+      <div class="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-bloom/10 blur-3xl" aria-hidden="true"></div>
+
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-bloom/25 bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-forest shadow-sm">
+            <span class="text-bloom">★ 5.0</span>
+            <span class="text-forest/30">•</span>
+            <span>Яндекс Карты</span>
+            <span class="text-forest/30">•</span>
+            <span>24/7</span>
+          </div>
+
+          <h1 class="mt-5 font-serif text-4xl font-bold leading-[1.12] tracking-tight text-forest sm:text-5xl lg:text-[54px]">
+            Свежие букеты и&nbsp;<span class="italic text-bloom">доставка 24/7</span> в&nbsp;Димитровграде
+          </h1>
+
+          <p class="mt-5 max-w-xl text-base leading-relaxed text-moss sm:text-lg">
+            Два круглосуточных салона цветов «Элит Флора» — в Старом городе и Соцгороде. Красиво упакуем свежие цветы, приложим записку с вашими тёплыми словами, согласуем букет онлайн и бережно доставим по городу и району.
+          </p>
+
+          <!-- Прямые кнопки связи без форм ПДн (152-ФЗ) -->
+          <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a
+              href="https://vk.com/irinasimtcova"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 rounded-2xl bg-bloom px-6 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-bloom-dark"
+            >
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"/>
+              </svg>
+              <span>Заказать букет во ВКонтакте</span>
+            </a>
+
+            <a
+              href="tel:+79378753899"
+              class="inline-flex items-center justify-center gap-2 rounded-2xl border border-forest/20 bg-white px-6 py-3.5 text-sm font-bold text-forest transition hover:border-forest/40 hover:bg-sagebg"
+            >
+              <svg class="h-4 w-4 text-bloom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>Позвонить 24/7</span>
+            </a>
+          </div>
+
+          <!-- Оба адреса сразу на первом экране -->
+          <div class="mt-8 grid grid-cols-1 gap-4 border-t border-forest/10 pt-6 sm:grid-cols-3">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-moss/75">Старый город</p>
+              <p class="mt-1 text-sm font-semibold text-forest">ул. Куйбышева, 194</p>
+              <a href="tel:+79378753899" class="mt-0.5 inline-block text-xs font-bold text-bloom hover:text-forest">
+                +7 (937) 875-38-99
+              </a>
+            </div>
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-moss/75">Соцгород</p>
+              <p class="mt-1 text-sm font-semibold text-forest">ул. Мориса Тореза, 2Е</p>
+              <a href="tel:+79276340100" class="mt-0.5 inline-block text-xs font-bold text-bloom hover:text-forest">
+                +7 (927) 634-01-00
+              </a>
+            </div>
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-moss/75">Режим работы</p>
+              <p class="mt-1 text-sm font-semibold text-forest">Ежедневно, 24/7</p>
+              <p class="mt-0.5 text-xs text-moss">Без перерывов и выходных</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Визуальная карточка в Hero -->
+        <!-- TODO: заменить на реальные фото букетов и витрины клиента -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-[28px] border border-forest/10 bg-gradient-to-br from-sagebg via-[#E8EDE7] to-blush p-5 shadow-sm sm:p-7">
+            <div class="overflow-hidden rounded-2xl bg-forest p-6 text-petal sm:p-7">
+              <div class="flex items-center justify-between text-xs font-semibold text-petal/75">
+                <span>Димитровград</span>
+                <span class="rounded-full bg-bloom/30 px-2.5 py-1 text-rose-100">Открыто 24/7</span>
+              </div>
+
+              <!-- Авторская ботаническая SVG-иллюстрация букета -->
+              <div class="my-6 flex justify-center">
+                <svg class="h-44 w-44 sm:h-48 sm:w-48" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Иллюстрация букета салона Элит Флора">
+                  <circle cx="100" cy="92" r="58" fill="#B85D68" fill-opacity="0.18"/>
+                  <circle cx="100" cy="92" r="38" fill="#F4E4E6" fill-opacity="0.14"/>
+                  <!-- Стебли и листья -->
+                  <path d="M100 166V90" stroke="#9EB9AA" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M100 156L72 96" stroke="#9EB9AA" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M100 156L128 96" stroke="#9EB9AA" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M88 124C74 118 66 106 66 94C78 96 88 106 90 120" fill="#5D8472"/>
+                  <path d="M112 124C126 118 134 106 134 94C122 96 112 106 110 120" fill="#5D8472"/>
+                  <!-- Центральный цветок -->
+                  <circle cx="100" cy="76" r="22" fill="#D98B95"/>
+                  <circle cx="93" cy="72" r="14" fill="#F4E4E6"/>
+                  <circle cx="107" cy="72" r="14" fill="#E8AEB6"/>
+                  <circle cx="100" cy="79" r="10" fill="#B85D68"/>
+                  <!-- Левый бутон -->
+                  <circle cx="68" cy="88" r="15" fill="#F4E4E6"/>
+                  <circle cx="68" cy="88" r="8" fill="#D98B95"/>
+                  <!-- Правый бутон -->
+                  <circle cx="132" cy="88" r="15" fill="#E8AEB6"/>
+                  <circle cx="132" cy="88" r="8" fill="#B85D68"/>
+                  <!-- Обёртка букета и лента -->
+                  <path d="M68 124L100 176L132 124H68Z" fill="#FBF8F5" fill-opacity="0.92"/>
+                  <path d="M84 148H116" stroke="#B85D68" stroke-width="5" stroke-linecap="round"/>
+                </svg>
+              </div>
+
+              <div class="border-t border-petal/15 pt-4">
+                <p class="font-serif text-xl font-semibold text-petal">Салон «Элит Флора»</p>
+                <p class="mt-1 text-xs leading-relaxed text-petal/75">
+                  Сюда подставим реальные фотографии ваших свежих букетов и композиций при запуске сайта.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог направлений -->
+    <section id="catalog" class="border-t border-forest/10 bg-white py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-bloom">Ассортимент</p>
+            <h2 class="mt-2 font-serif text-3xl font-bold tracking-tight text-forest sm:text-4xl">
+              Букеты и композиции
+            </h2>
+          </div>
+          <p class="max-w-md text-xs leading-relaxed text-moss sm:text-sm">
+            Пример структуры каталога — при запуске подставим ваши реальные фотографии букетов, актуальные цены и сезонные подборки.
+          </p>
+        </div>
+
+        <!-- Интерактивный фильтр (чистый vanilla JS) -->
+        <div class="mt-7 flex flex-wrap gap-2" role="group" aria-label="Фильтр разделов каталога">
+          <button type="button" data-filter="all" aria-pressed="true" class="filter-tab rounded-full border border-forest/15 bg-petal px-4 py-2 text-xs font-bold text-forest transition hover:border-forest/40 sm:text-sm">
+            Всё
+          </button>
+          <button type="button" data-filter="bouquets" aria-pressed="false" class="filter-tab rounded-full border border-forest/15 bg-petal px-4 py-2 text-xs font-bold text-forest transition hover:border-forest/40 sm:text-sm">
+            Букеты
+          </button>
+          <button type="button" data-filter="compositions" aria-pressed="false" class="filter-tab rounded-full border border-forest/15 bg-petal px-4 py-2 text-xs font-bold text-forest transition hover:border-forest/40 sm:text-sm">
+            Композиции
+          </button>
+          <button type="button" data-filter="delivery" aria-pressed="false" class="filter-tab rounded-full border border-forest/15 bg-petal px-4 py-2 text-xs font-bold text-forest transition hover:border-forest/40 sm:text-sm">
+            Доставка и дополнения
+          </button>
+        </div>
+
+        <!-- Карточки каталога -->
+        <div id="catalog-grid" class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article data-category="bouquets" class="catalog-card flex flex-col justify-between rounded-3xl border border-forest/10 bg-petal/80 p-6 transition hover:border-bloom/40 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-sagebg px-3 py-1 text-[11px] font-bold text-forest">Букеты</span>
+                <span class="text-xs font-semibold text-moss/75">Под ваш бюджет</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-forest">Авторские сборные букеты</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-moss">
+                Собираем стильные букеты под конкретный повод и палитру — с учётом всех пожеланий по цветам и оформлению.
+              </p>
+            </div>
+            <p class="mt-5 border-t border-forest/10 pt-3.5 text-xs font-semibold text-moss">
+              Цену и наличие уточняйте у флориста
+            </p>
+          </article>
+
+          <article data-category="bouquets" class="catalog-card flex flex-col justify-between rounded-3xl border border-forest/10 bg-petal/80 p-6 transition hover:border-bloom/40 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-blush px-3 py-1 text-[11px] font-bold text-bloom-dark">Классика</span>
+                <span class="text-xs font-semibold text-moss/75">Свежая поставка</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-forest">Розы и монобукеты</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-moss">
+                От аккуратного букета-комплимента до пышной охапки роз, хризантем или сезонных цветов в лаконичной упаковке.
+              </p>
+            </div>
+            <p class="mt-5 border-t border-forest/10 pt-3.5 text-xs font-semibold text-moss">
+              Цену и наличие уточняйте у флориста
+            </p>
+          </article>
+
+          <article data-category="compositions" class="catalog-card flex flex-col justify-between rounded-3xl border border-forest/10 bg-petal/80 p-6 transition hover:border-bloom/40 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-sagebg px-3 py-1 text-[11px] font-bold text-forest">Удобно дарить</span>
+                <span class="text-xs font-semibold text-moss/75">Не нужна ваза</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-forest">Шляпные коробки и корзины</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-moss">
+                Цветочные композиции на флористической губке — долго сохраняют свежесть и удобно переносятся в руках или авто.
+              </p>
+            </div>
+            <p class="mt-5 border-t border-forest/10 pt-3.5 text-xs font-semibold text-moss">
+              Цену и наличие уточняйте у флориста
+            </p>
+          </article>
+
+          <article data-category="compositions" class="catalog-card flex flex-col justify-between rounded-3xl border border-forest/10 bg-petal/80 p-6 transition hover:border-bloom/40 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-sagebg px-3 py-1 text-[11px] font-bold text-forest">События</span>
+                <span class="text-xs font-semibold text-moss/75">Предзаказ</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-forest">Праздничная флористика</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-moss">
+                Букеты на свадьбу, юбилей, выписку из роддома и корпоративные поздравления — можно согласовать заранее.
+              </p>
+            </div>
+            <p class="mt-5 border-t border-forest/10 pt-3.5 text-xs font-semibold text-moss">
+              Примеры готовых работ — в группе ВК
+            </p>
+          </article>
+
+          <article data-category="delivery" class="catalog-card flex flex-col justify-between rounded-3xl border border-forest/10 bg-petal/80 p-6 transition hover:border-bloom/40 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-sagebg px-3 py-1 text-[11px] font-bold text-forest">Детали</span>
+                <span class="text-xs font-semibold text-moss/75">К любому букету</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-forest">Открытки и дополнения</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-moss">
+                Подпишем открытку с вашим текстом и поможем красиво оформить подарок, даже если вы заказываете из другого города.
+              </p>
+            </div>
+            <p class="mt-5 border-t border-forest/10 pt-3.5 text-xs font-semibold text-moss">
+              Ассортимент уточняйте у флориста
+            </p>
+          </article>
+
+          <article data-category="delivery" class="catalog-card flex flex-col justify-between rounded-3xl border border-bloom/30 bg-sagebg/80 p-6 transition hover:border-bloom/60 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-forest px-3 py-1 text-[11px] font-bold text-petal">24/7</span>
+                <span class="text-xs font-semibold text-moss">Город и район</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-forest">Доставка по городу и району</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-moss">
+                Согласуем букет онлайн, красиво упакуем, приложим записку с тёплыми словами и бережно доставим точно вовремя — днём или ночью.
+              </p>
+            </div>
+            <div class="mt-5 border-t border-forest/10 pt-3.5">
+              <a href="https://vk.com/irinasimtcova" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-bloom-dark transition hover:text-forest">
+                <span>Оформить заказ во ВКонтакте</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Реальные факты о салоне -->
+    <section id="about" class="border-t border-forest/10 bg-petal py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-widest text-bloom">Почему «Элит Флора»</p>
+          <h2 class="mt-2 font-serif text-3xl font-bold tracking-tight text-forest sm:text-4xl">
+            Удобно заказать в любое время суток
+          </h2>
+        </div>
+
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-3xl border border-forest/10 bg-white p-6">
+            <p class="font-serif text-2xl font-bold text-bloom">24/7</p>
+            <h3 class="mt-2 text-base font-bold text-forest">Работаем круглосуточно</h3>
+            <p class="mt-2 text-sm leading-relaxed text-moss">
+              Оба салона открыты днём и ночью — можно забрать букет ранним утром или оформить ночную доставку.
+            </p>
+          </div>
+
+          <div class="rounded-3xl border border-forest/10 bg-white p-6">
+            <p class="font-serif text-2xl font-bold text-bloom">2 района</p>
+            <h3 class="mt-2 text-base font-bold text-forest">Старый город и Соцгород</h3>
+            <p class="mt-2 text-sm leading-relaxed text-moss">
+              Салоны на ул. Куйбышева, 194 и ул. Мориса Тореза, 2Е — удобно заехать по пути или быстрее доставить по вашему району.
+            </p>
+          </div>
+
+          <div class="rounded-3xl border border-forest/10 bg-white p-6">
+            <p class="font-serif text-2xl font-bold text-bloom">5.0 ★</p>
+            <h3 class="mt-2 text-base font-bold text-forest">Высокая оценка клиентов</h3>
+            <p class="mt-2 text-sm leading-relaxed text-moss">
+              В отзывах на Яндекс Картах покупатели отмечают свежесть цветов, аккуратную сборку и внимательных флористов.
+            </p>
+          </div>
+
+          <div class="rounded-3xl border border-forest/10 bg-white p-6">
+            <p class="font-serif text-2xl font-bold text-bloom">Онлайн</p>
+            <h3 class="mt-2 text-base font-bold text-forest">Фотоотчёт перед отправкой</h3>
+            <p class="mt-2 text-sm leading-relaxed text-moss">
+              Помогаем выбрать цветы в переписке ВК или по телефону и присылаем фото готового букета по запросу.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты и интерактивный переключатель 2 филиалов -->
+    <section id="branches" class="border-t border-forest/10 bg-white py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-bloom">Адреса и карта</p>
+            <h2 class="mt-2 font-serif text-3xl font-bold text-forest sm:text-4xl">Два круглосуточных салона</h2>
+          </div>
+
+          <!-- Переключатель филиалов -->
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Выбор филиала на карте">
+            <button type="button" data-branch="old" aria-pressed="true" class="branch-tab rounded-full border border-forest/15 bg-petal px-4 py-2 text-xs font-bold text-forest transition hover:border-forest/40 sm:text-sm">
+              Старый город · Куйбышева, 194
+            </button>
+            <button type="button" data-branch="soc" aria-pressed="false" class="branch-tab rounded-full border border-forest/15 bg-petal px-4 py-2 text-xs font-bold text-forest transition hover:border-forest/40 sm:text-sm">
+              Соцгород · Мориса Тореза, 2Е
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-8 grid gap-8 lg:grid-cols-12">
+          <div class="flex flex-col justify-between rounded-[28px] border border-forest/10 bg-petal p-6 sm:p-8 lg:col-span-5">
+            <div>
+              <span id="branch-badge" class="inline-flex rounded-full bg-sagebg px-3 py-1 text-xs font-bold text-forest">
+                Старый город · Круглосуточно
+              </span>
+
+              <dl class="mt-6 space-y-4 text-sm">
+                <div>
+                  <dt class="text-[11px] font-bold uppercase tracking-wider text-moss/75">Выбранный салон</dt>
+                  <dd id="branch-address" class="mt-1 text-base font-bold text-forest">г. Димитровград, ул. Куйбышева, 194</dd>
+                  <dd id="branch-landmark" class="mt-0.5 text-xs text-moss">1 этаж, ориентир — рядом с ТЦ «Гулливер»</dd>
+                </div>
+                <div>
+                  <dt class="text-[11px] font-bold uppercase tracking-wider text-moss/75">Телефон филиала (24/7)</dt>
+                  <dd class="mt-1">
+                    <a id="branch-phone-link" href="tel:+79378753899" class="text-base font-extrabold text-forest underline decoration-bloom/50 underline-offset-4 transition hover:text-bloom">
+                      +7 (937) 875-38-99
+                    </a>
+                  </dd>
+                </div>
+                <div class="rounded-2xl border border-forest/10 bg-white/80 p-3.5 text-xs text-moss">
+                  <p class="font-bold text-forest">Телефоны доставки (24/7):</p>
+                  <p class="mt-1">Куйбышева, 194: <a href="tel:+79378753899" class="font-semibold text-forest hover:text-bloom">+7 (937) 875-38-99</a></p>
+                  <p class="mt-0.5">Мориса Тореза, 2Е: <a href="tel:+79276340100" class="font-semibold text-forest hover:text-bloom">+7 (927) 634-01-00</a></p>
+                  <p class="mt-0.5">Доставка (доп. номер): <a href="tel:+79372739866" class="font-semibold text-forest hover:text-bloom">+7 (937) 273-98-66</a></p>
+                </div>
+              </dl>
+            </div>
+
+            <div class="mt-6 flex flex-col gap-2.5">
+              <a
+                href="https://vk.com/irinasimtcova"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-2xl bg-forest px-5 py-3.5 text-sm font-bold text-petal transition hover:bg-bloom"
+              >
+                Написать для заказа в ВК
+              </a>
+              <div class="grid grid-cols-2 gap-2.5">
+                <a
+                  id="branch-tg-btn"
+                  href="https://t.me/ElitFloradd"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center rounded-2xl border border-forest/15 bg-white px-4 py-3 text-xs font-bold text-forest transition hover:border-forest/35 hover:bg-sagebg sm:text-sm"
+                >
+                  Telegram филиала
+                </a>
+                <a
+                  id="branch-max-btn"
+                  href="https://max.ru/u/f9LHodD0cOId532t-Syh3YkT-9fsiW_cL4GIoiRXutAXSEaVWQk-rtJNias"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center rounded-2xl border border-forest/15 bg-white px-4 py-3 text-xs font-bold text-forest transition hover:border-forest/35 hover:bg-sagebg sm:text-sm"
+                >
+                  MAX филиала
+                </a>
+              </div>
+              <div class="grid grid-cols-2 gap-2.5">
+                <a
+                  href="https://vk.com/elitfloradd"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center rounded-2xl border border-forest/15 bg-white px-4 py-3 text-xs font-bold text-forest transition hover:border-forest/35 hover:bg-sagebg sm:text-sm"
+                >
+                  Группа ВК
+                </a>
+                <a
+                  id="branch-route-btn"
+                  href="https://yandex.ru/maps/?rtext=~54.217373,49.621216"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center rounded-2xl border border-forest/15 bg-white px-4 py-3 text-xs font-bold text-forest transition hover:border-forest/35 hover:bg-sagebg sm:text-sm"
+                >
+                  Яндекс Карты
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded-[28px] border border-forest/10 bg-sagebg lg:col-span-7">
+            <iframe
+              id="branch-map"
+              src="https://yandex.ru/map-widget/v1/?ll=49.621216%2C54.217373&z=16&pt=49.621216%2C54.217373%2Cpm2rdm"
+              title="Салон цветов «Элит Флора» на Яндекс Картах — Димитровград"
+              class="h-80 w-full border-0 lg:h-full lg:min-h-[420px]"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="border-t border-forest/10 bg-petal py-7">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-center text-xs text-moss sm:flex-row sm:px-6 sm:text-left">
+      <p>© Салон цветов «Элит Флора» · г. Димитровград · Круглосуточно 24/7</p>
+      <p class="rounded-full border border-forest/10 bg-white px-3.5 py-1 font-semibold text-moss">
+        Демонстрационный прототип сайта
+      </p>
+    </div>
+  </footer>
+
+  <!-- Минимум vanilla JS: фильтр каталога + переключатель 2 филиалов -->
+  <script>
+    (function () {
+      const filterTabs = document.querySelectorAll('.filter-tab');
+      const cards = document.querySelectorAll('.catalog-card');
+
+      filterTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const filter = tab.getAttribute('data-filter');
+          filterTabs.forEach(function (btn) {
+            btn.setAttribute('aria-pressed', btn === tab ? 'true' : 'false');
+          });
+          cards.forEach(function (card) {
+            const category = card.getAttribute('data-category');
+            card.style.display = (filter === 'all' || category === filter) ? '' : 'none';
+          });
+        });
+      });
+
+      const branches = {
+        old: {
+          badge: 'Старый город · Круглосуточно',
+          address: 'г. Димитровград, ул. Куйбышева, 194',
+          landmark: '1 этаж, ориентир — около «Гулливера»',
+          phoneDisplay: '+7 (937) 875-38-99',
+          phoneHref: 'tel:+79378753899',
+          tgHref: 'https://t.me/ElitFloradd',
+          maxHref: 'https://max.ru/u/f9LHodD0cOId532t-Syh3YkT-9fsiW_cL4GIoiRXutAXSEaVWQk-rtJNias',
+          routeHref: 'https://yandex.ru/maps/?rtext=~54.217373,49.621216',
+          mapSrc: 'https://yandex.ru/map-widget/v1/?ll=49.621216%2C54.217373&z=16&pt=49.621216%2C54.217373%2Cpm2rdm'
+        },
+        soc: {
+          badge: 'Соцгород · Круглосуточно',
+          address: 'г. Димитровград, ул. Мориса Тореза, 2Е',
+          landmark: 'Район ДК «Строитель» / Дворца спорта «Дельфин»',
+          phoneDisplay: '+7 (927) 634-01-00',
+          phoneHref: 'tel:+79276340100',
+          tgHref: 'https://t.me/ElitfloraMorisaToreza',
+          maxHref: 'https://max.ru/u/f9LHodD0cOIcB4DaXhJjHZyKQTbkGonEhZ7of9AcqGN5q2c0I__ouZavwqs',
+          routeHref: 'https://yandex.ru/maps/?rtext=~54.233201,49.564645',
+          mapSrc: 'https://yandex.ru/map-widget/v1/?ll=49.564645%2C54.233201&z=16&pt=49.564645%2C54.233201%2Cpm2rdm'
+        }
+      };
+
+      const branchTabs = document.querySelectorAll('.branch-tab');
+      const elBadge = document.getElementById('branch-badge');
+      const elAddress = document.getElementById('branch-address');
+      const elLandmark = document.getElementById('branch-landmark');
+      const elPhone = document.getElementById('branch-phone-link');
+      const elTgBtn = document.getElementById('branch-tg-btn');
+      const elMaxBtn = document.getElementById('branch-max-btn');
+      const elRouteBtn = document.getElementById('branch-route-btn');
+      const elMap = document.getElementById('branch-map');
+
+      branchTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const key = tab.getAttribute('data-branch');
+          const data = branches[key];
+          if (!data) return;
+
+          branchTabs.forEach(function (btn) {
+            btn.setAttribute('aria-pressed', btn === tab ? 'true' : 'false');
+          });
+
+          elBadge.textContent = data.badge;
+          elAddress.textContent = data.address;
+          elLandmark.textContent = data.landmark;
+          elPhone.textContent = data.phoneDisplay;
+          elPhone.setAttribute('href', data.phoneHref);
+          elTgBtn.setAttribute('href', data.tgHref);
+          elMaxBtn.setAttribute('href', data.maxHref);
+          elRouteBtn.setAttribute('href', data.routeHref);
+          elMap.setAttribute('src', data.mapSrc);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

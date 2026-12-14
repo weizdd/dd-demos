@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кофейня «Лето» — кофе, завтраки весь день и десерты в Димитровграде</title>
+  <meta name="description" content="Кофейня «Лето» в Димитровграде (просп. Автостроителей, 76А). Классический и фильтр-кофе, завтраки весь день, свежая выпечка и десерты. Ежедневно 08:30–20:00." />
+
+  <!-- Open Graph для аккуратного превью в Telegram, WhatsApp и ВК -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Кофейня «Лето» — Димитровград, просп. Автостроителей, 76А" />
+  <meta property="og:description" content="Свежий кофе, завтраки весь день, выпечка и десерты. Работаем ежедневно с 08:30 до 20:00." />
+  <meta property="og:locale" content="ru_RU" />
+
+  <!-- 100% локальный собранный CSS без cdn.tailwindcss.com и зарубежных CDN (работает в РФ без VPN) -->
+  <link rel="stylesheet" href="./styles.css" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #FAF6F0;
+      color: #261C16;
+      overflow-x: hidden;
+    }
+    .menu-tab[aria-pressed="true"] {
+      background-color: #261C16;
+      color: #FAF6F0;
+      border-color: #261C16;
+    }
+  </style>
+
+  <!-- JSON-LD микроразметка LocalBusiness / CafeOrCoffeeShop -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Кофейня «Лето»",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Димитровград",
+      "addressRegion": "Ульяновская область",
+      "streetAddress": "проспект Автостроителей, 76А",
+      "addressCountry": "RU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 54.208744,
+      "longitude": 49.600071
+    },
+    "telephone": "+79603663665",
+    "openingHours": "Mo-Su 08:30-20:00",
+    "sameAs": [
+      "https://vk.com/leto_dd"
+    ]
+  }
+  </script>
+</head>
+<body class="font-sans antialiased selection:bg-terracotta/20 selection:text-espresso">
+
+  <!-- Шапка -->
+  <header class="sticky top-0 z-30 border-b border-espresso/10 bg-oat/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-terracotta text-oat shadow-sm" aria-hidden="true">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </span>
+        <div>
+          <span class="block font-serif text-lg font-bold leading-none text-espresso sm:text-xl">Лето</span>
+          <span class="mt-0.5 block text-[11px] font-medium text-roast">Кофейня · Димитровград</span>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-semibold text-roast md:flex" aria-label="Навигация по странице">
+        <a href="#menu" class="transition hover:text-espresso">Меню</a>
+        <a href="#about" class="transition hover:text-espresso">О кофейне</a>
+        <a href="#contacts" class="transition hover:text-espresso">Как добраться</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a
+          href="https://vk.com/leto_dd"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden rounded-full border border-espresso/15 bg-white px-4 py-2 text-xs font-bold text-espresso transition hover:border-espresso/30 hover:bg-sand/60 sm:inline-flex"
+        >
+          ВКонтакте
+        </a>
+        <a
+          href="tel:+79603663665"
+          class="inline-flex items-center gap-1.5 rounded-full bg-espresso px-4 py-2 text-xs font-bold text-oat transition hover:bg-terracotta sm:text-sm"
+        >
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Позвонить</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран (Hero) -->
+    <section class="relative overflow-hidden pb-14 pt-8 sm:pb-20 sm:pt-14">
+      <!-- Мягкий тёплый акцент на фоне -->
+      <div class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-terracotta/10 blur-3xl" aria-hidden="true"></div>
+
+      <div class="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-terracotta/25 bg-white/80 px-3.5 py-1.5 text-xs font-semibold text-espresso shadow-sm">
+            <span class="text-terracotta">★ 4.8+</span>
+            <span class="text-espresso/30">•</span>
+            <span>Яндекс Карты и 2ГИС</span>
+            <span class="text-espresso/30">•</span>
+            <span>Ежедневно 08:30–20:00</span>
+          </div>
+
+          <h1 class="mt-5 font-serif text-4xl font-bold leading-[1.12] tracking-tight text-espresso sm:text-5xl lg:text-[56px]">
+            Свежий кофе и&nbsp;<span class="italic text-terracotta">завтраки весь день</span> в&nbsp;кофейне «Лето»
+          </h1>
+
+          <p class="mt-5 max-w-xl text-base leading-relaxed text-roast sm:text-lg">
+            Уютная кофейня на проспекте Автостроителей в Димитровграде. Варим классику и фильтр-кофе, подаём шакшуку, сырники и свежие десерты — в зале или с собой по предзаказу.
+          </p>
+
+          <!-- Прямые кнопки связи без форм сбора ПДн (152-ФЗ) -->
+          <div class="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a
+              href="https://vk.com/leto_dd"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2 rounded-2xl bg-terracotta px-6 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-terracotta-dark"
+            >
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"/>
+              </svg>
+              <span>Написать во ВКонтакте</span>
+            </a>
+
+            <a
+              href="tel:+79603663665"
+              class="inline-flex items-center justify-center gap-2 rounded-2xl border border-espresso/20 bg-white px-6 py-3.5 text-sm font-bold text-espresso transition hover:border-espresso/40 hover:bg-sand/50"
+            >
+              <svg class="h-4 w-4 text-terracotta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>Позвонить для предзаказа</span>
+            </a>
+          </div>
+
+          <!-- Ключевые реквизиты сразу на первом экране -->
+          <div class="mt-8 grid grid-cols-1 gap-4 border-t border-espresso/10 pt-6 sm:grid-cols-3">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-roast/70">Адрес</p>
+              <p class="mt-1 text-sm font-semibold text-espresso">просп. Автостроителей, 76А</p>
+            </div>
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-roast/70">Часы работы</p>
+              <p class="mt-1 text-sm font-semibold text-espresso">Ежедневно, 08:30–20:00</p>
+            </div>
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-roast/70">Предзаказ по телефону</p>
+              <p class="mt-1 text-sm font-semibold text-espresso">
+                <a href="tel:+79603663665" class="underline decoration-terracotta/50 underline-offset-4 transition hover:text-terracotta">
+                  +7 (960) 366-36-65
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Визуальная карточка в Hero -->
+        <!-- TODO: заменить на реальные фото клиента (интерьер кофейни, чашка кофе, завтраки) -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-[28px] border border-espresso/10 bg-gradient-to-br from-sand via-[#EFE1CF] to-[#E6CBB3] p-5 shadow-sm sm:p-7">
+            <div class="overflow-hidden rounded-2xl bg-espresso p-6 text-oat sm:p-7">
+              <div class="flex items-center justify-between text-xs font-semibold text-oat/75">
+                <span>Димитровград</span>
+                <span class="rounded-full bg-terracotta/25 px-2.5 py-1 text-amber-200">Открыто с 08:30</span>
+              </div>
+
+              <!-- Авторская векторная иллюстрация кофейной чашки и солнца -->
+              <div class="my-6 flex justify-center">
+                <svg class="h-44 w-44 sm:h-48 sm:w-48" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Иллюстрация чашки кофе кофейни Лето">
+                  <circle cx="100" cy="86" r="54" fill="#C4633E" fill-opacity="0.22"/>
+                  <circle cx="100" cy="86" r="36" fill="#D98359" fill-opacity="0.32"/>
+                  <!-- Пар над чашкой -->
+                  <path d="M84 68C84 60 90 58 90 50" stroke="#F2E8DC" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M100 64C100 54 106 52 106 42" stroke="#F2E8DC" stroke-width="2.5" stroke-linecap="round"/>
+                  <path d="M116 68C116 60 122 58 122 50" stroke="#F2E8DC" stroke-width="2.5" stroke-linecap="round"/>
+                  <!-- Чашка -->
+                  <path d="M56 84H140V122C140 144.091 122.091 162 100 162H96C73.9086 162 56 144.091 56 122V84Z" fill="#FAF6F0"/>
+                  <path d="M56 84H140V95H56V84Z" fill="#E9DAC7"/>
+                  <!-- Ручка чашки -->
+                  <path d="M140 96H150C159.941 96 168 104.059 168 114C168 123.941 159.941 132 150 132H138" stroke="#FAF6F0" stroke-width="7" stroke-linecap="round"/>
+                  <!-- Блюдце -->
+                  <rect x="44" y="164" width="108" height="8" rx="4" fill="#C4633E"/>
+                  <!-- Кофейное зерно на чашке -->
+                  <ellipse cx="98" cy="124" rx="11" ry="15" transform="rotate(-18 98 124)" fill="#261C16"/>
+                  <path d="M94 111C99 119 98 128 102 137" stroke="#FAF6F0" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+
+              <div class="border-t border-oat/15 pt-4">
+                <p class="font-serif text-xl font-semibold text-oat">Кофейня «Лето»</p>
+                <p class="mt-1 text-xs leading-relaxed text-oat/75">
+                  Место для реальных фотографий вашего зала, напитков и завтраков при запуске сайта.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок Меню -->
+    <section id="menu" class="border-t border-espresso/10 bg-white py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Что попробовать</p>
+            <h2 class="mt-2 font-serif text-3xl font-bold tracking-tight text-espresso sm:text-4xl">
+              Меню кофейни
+            </h2>
+          </div>
+          <p class="max-w-md text-xs leading-relaxed text-roast sm:text-sm">
+            Пример структуры меню на основе реальных позиций кофейни — при запуске подставим ваш актуальный прайс и фотографии.
+          </p>
+        </div>
+
+        <!-- Фильтр категорий (чистый vanilla JS) -->
+        <div class="mt-7 flex flex-wrap gap-2" role="group" aria-label="Фильтр разделов меню">
+          <button type="button" data-filter="all" aria-pressed="true" class="menu-tab rounded-full border border-espresso/15 bg-oat px-4 py-2 text-xs font-bold text-espresso transition hover:border-espresso/40 sm:text-sm">
+            Всё меню
+          </button>
+          <button type="button" data-filter="coffee" aria-pressed="false" class="menu-tab rounded-full border border-espresso/15 bg-oat px-4 py-2 text-xs font-bold text-espresso transition hover:border-espresso/40 sm:text-sm">
+            Кофе и напитки
+          </button>
+          <button type="button" data-filter="breakfast" aria-pressed="false" class="menu-tab rounded-full border border-espresso/15 bg-oat px-4 py-2 text-xs font-bold text-espresso transition hover:border-espresso/40 sm:text-sm">
+            Завтраки весь день
+          </button>
+          <button type="button" data-filter="desserts" aria-pressed="false" class="menu-tab rounded-full border border-espresso/15 bg-oat px-4 py-2 text-xs font-bold text-espresso transition hover:border-espresso/40 sm:text-sm">
+            Десерты и сэндвичи
+          </button>
+        </div>
+
+        <!-- Сетка карточек меню -->
+        <div id="menu-grid" class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article data-category="coffee" class="menu-card flex flex-col justify-between rounded-3xl border border-espresso/10 bg-oat/70 p-6 transition hover:border-terracotta/40 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-sand px-3 py-1 text-[11px] font-bold text-espresso">Кофе</span>
+                <span class="text-xs font-semibold text-roast/70">В зале и с собой</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-espresso">Классика и фильтр-кофе</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-roast">
+                Капучино, латте, американо, бамбл-кофе и фильтр-кофе на свежей обжарке — с мягким сбалансированным вкусом без лишней горечи.
+              </p>
+            </div>
+            <p class="mt-5 border-t border-espresso/10 pt-3.5 text-xs font-semibold text-roast">
+              Актуальную цену уточняйте у бариста
+            </p>
+          </article>
+
+          <article data-category="breakfast" class="menu-card flex flex-col justify-between rounded-3xl border border-espresso/10 bg-oat/70 p-6 transition hover:border-terracotta/40 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-terracotta/15 px-3 py-1 text-[11px] font-bold text-terracotta-dark">Весь день</span>
+                <span class="text-xs font-semibold text-roast/70">С 08:30 до 20:00</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-espresso">Горячие завтраки</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-roast">
+                Шакшука на сковороде с томатами и перцем, нежные сырники, блины и панкейки с шоколадным топпингом — доступны не только утром.
+              </p>
+            </div>
+            <p class="mt-5 border-t border-espresso/10 pt-3.5 text-xs font-semibold text-roast">
+              Актуальную цену уточняйте у бариста
+            </p>
+          </article>
+
+          <article data-category="desserts" class="menu-card flex flex-col justify-between rounded-3xl border border-espresso/10 bg-oat/70 p-6 transition hover:border-terracotta/40 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-sand px-3 py-1 text-[11px] font-bold text-espresso">Витрина</span>
+                <span class="text-xs font-semibold text-roast/70">К кофе и чаю</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-espresso">Выпечка и десерты</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-roast">
+                Свежая выпечка, чизкейки, эклеры, макаруны и порционные торты — ассортимент витрины регулярно обновляется.
+              </p>
+            </div>
+            <p class="mt-5 border-t border-espresso/10 pt-3.5 text-xs font-semibold text-roast">
+              Наличие и цены уточняйте на витрине
+            </p>
+          </article>
+
+          <article data-category="desserts" class="menu-card flex flex-col justify-between rounded-3xl border border-espresso/10 bg-oat/70 p-6 transition hover:border-terracotta/40 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-sand px-3 py-1 text-[11px] font-bold text-espresso">Перекус</span>
+                <span class="text-xs font-semibold text-roast/70">Удобно с собой</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-espresso">Сэндвичи и салаты</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-roast">
+                Сытные сэндвичи и лёгкие салаты для быстрого обеда, перерыва между делами или прогулки по городу.
+              </p>
+            </div>
+            <p class="mt-5 border-t border-espresso/10 pt-3.5 text-xs font-semibold text-roast">
+              Актуальную цену уточняйте у бариста
+            </p>
+          </article>
+
+          <article data-category="coffee" class="menu-card flex flex-col justify-between rounded-3xl border border-espresso/10 bg-oat/70 p-6 transition hover:border-terracotta/40 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-sand px-3 py-1 text-[11px] font-bold text-espresso">Не кофе</span>
+                <span class="text-xs font-semibold text-roast/70">Сезонное меню</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-espresso">Матча, какао и Bubble Tea</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-roast">
+                Ароматный чай, какао, горячий шоколад, матча, молочные коктейли, Bubble Tea и тёплые сезонные напитки.
+              </p>
+            </div>
+            <p class="mt-5 border-t border-espresso/10 pt-3.5 text-xs font-semibold text-roast">
+              Сезонные новинки публикуем в группе ВКонтакте
+            </p>
+          </article>
+
+          <article data-category="coffee" class="menu-card flex flex-col justify-between rounded-3xl border border-terracotta/30 bg-sand/60 p-6 transition hover:border-terracotta/60 hover:shadow-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full bg-espresso px-3 py-1 text-[11px] font-bold text-oat">Без очереди</span>
+                <span class="text-xs font-semibold text-roast">По звонку</span>
+              </div>
+              <h3 class="mt-4 font-serif text-xl font-bold text-espresso">Предзаказ к вашему приходу</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-roast">
+                Торопитесь утром? Позвоните заранее — бариста приготовит кофе и завтрак к нужному времени, чтобы вы просто забрали заказ.
+              </p>
+            </div>
+            <div class="mt-5 border-t border-espresso/10 pt-3.5">
+              <a href="tel:+79603663665" class="inline-flex items-center gap-1.5 text-xs font-bold text-terracotta-dark transition hover:text-espresso">
+                <span>Позвонить: +7 (960) 366-36-65</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Факты о кофейне (без выдуманных цифр) -->
+    <section id="about" class="border-t border-espresso/10 bg-oat py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-widest text-terracotta">О кофейне</p>
+          <h2 class="mt-2 font-serif text-3xl font-bold tracking-tight text-espresso sm:text-4xl">
+            Место, куда удобно зайти утром и днём
+          </h2>
+        </div>
+
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-3xl border border-espresso/10 bg-white p-6">
+            <p class="font-serif text-2xl font-bold text-terracotta">08:30</p>
+            <h3 class="mt-2 text-base font-bold text-espresso">Открыты каждый день</h3>
+            <p class="mt-2 text-sm leading-relaxed text-roast">
+              Работаем без выходных до 20:00 — удобно взять кофе перед работой или заглянуть вечером за десертом.
+            </p>
+          </div>
+
+          <div class="rounded-3xl border border-espresso/10 bg-white p-6">
+            <p class="font-serif text-2xl font-bold text-terracotta">Весь день</p>
+            <h3 class="mt-2 text-base font-bold text-espresso">Завтраки без ограничений</h3>
+            <p class="mt-2 text-sm leading-relaxed text-roast">
+              Шакшуку, сырники и панкейки готовим в любое время дня, а не только до 12:00.
+            </p>
+          </div>
+
+          <div class="rounded-3xl border border-espresso/10 bg-white p-6">
+            <p class="font-serif text-2xl font-bold text-terracotta">4.8+</p>
+            <h3 class="mt-2 text-base font-bold text-espresso">Высокие оценки гостей</h3>
+            <p class="mt-2 text-sm leading-relaxed text-roast">
+              В отзывах на Яндекс Картах и 2ГИС гости отмечают вкусный кофе, свежую витрину и доброжелательных бариста.
+            </p>
+          </div>
+
+          <div class="rounded-3xl border border-espresso/10 bg-white p-6">
+            <p class="font-serif text-2xl font-bold text-terracotta">Рядом</p>
+            <h3 class="mt-2 text-base font-bold text-espresso">Проспект Автостроителей</h3>
+            <p class="mt-2 text-sm leading-relaxed text-roast">
+              Удобный заезд по адресу просп. Автостроителей, 76А — легко найти по навигатору и забрать заказ по пути.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты и Яндекс Карта -->
+    <section id="contacts" class="border-t border-espresso/10 bg-white py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="grid gap-8 lg:grid-cols-12">
+          <div class="flex flex-col justify-between rounded-[28px] border border-espresso/10 bg-oat p-6 sm:p-8 lg:col-span-5">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-widest text-terracotta">Контакты</p>
+              <h2 class="mt-2 font-serif text-3xl font-bold text-espresso">Ждём вас в «Лете»</h2>
+
+              <dl class="mt-6 space-y-4 text-sm">
+                <div>
+                  <dt class="text-[11px] font-bold uppercase tracking-wider text-roast/70">Адрес</dt>
+                  <dd class="mt-1 font-semibold text-espresso">г. Димитровград, просп. Автостроителей, 76А</dd>
+                </div>
+                <div>
+                  <dt class="text-[11px] font-bold uppercase tracking-wider text-roast/70">Режим работы</dt>
+                  <dd class="mt-1 font-semibold text-espresso">Ежедневно с 08:30 до 20:00</dd>
+                </div>
+                <div>
+                  <dt class="text-[11px] font-bold uppercase tracking-wider text-roast/70">Телефон для предзаказа</dt>
+                  <dd class="mt-1">
+                    <a href="tel:+79603663665" class="text-base font-extrabold text-espresso underline decoration-terracotta/50 underline-offset-4 transition hover:text-terracotta">
+                      +7 (960) 366-36-65
+                    </a>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="mt-8 flex flex-col gap-2.5">
+              <a
+                href="https://vk.com/leto_dd"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-2xl bg-espresso px-5 py-3.5 text-sm font-bold text-oat transition hover:bg-terracotta"
+              >
+                Открыть группу ВКонтакте
+              </a>
+              <div class="grid grid-cols-2 gap-2.5">
+                <a
+                  href="tel:+79603663665"
+                  class="inline-flex items-center justify-center rounded-2xl border border-espresso/15 bg-white px-4 py-3 text-xs font-bold text-espresso transition hover:border-espresso/35 hover:bg-sand/50 sm:text-sm"
+                >
+                  Позвонить
+                </a>
+                <a
+                  href="https://yandex.ru/maps/?rtext=~54.208744,49.600071"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center rounded-2xl border border-espresso/15 bg-white px-4 py-3 text-xs font-bold text-espresso transition hover:border-espresso/35 hover:bg-sand/50 sm:text-sm"
+                >
+                  Яндекс Карты
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded-[28px] border border-espresso/10 bg-sand lg:col-span-7">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?ll=49.600071%2C54.208744&z=16&pt=49.600071%2C54.208744%2Cpm2rdm"
+              title="Кофейня «Лето» на Яндекс Картах — Димитровград, просп. Автостроителей, 76А"
+              class="h-80 w-full border-0 lg:h-full lg:min-h-[420px]"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="border-t border-espresso/10 bg-oat py-7">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-center text-xs text-roast sm:flex-row sm:px-6 sm:text-left">
+      <p>© Кофейня «Лето» · г. Димитровград, просп. Автостроителей, 76А</p>
+      <p class="rounded-full border border-espresso/10 bg-white px-3.5 py-1 font-semibold text-roast">
+        Демонстрационный прототип сайта
+      </p>
+    </div>
+  </footer>
+
+  <!-- Минимум vanilla JS: переключение категорий меню -->
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.menu-tab');
+      const cards = document.querySelectorAll('.menu-card');
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const filter = tab.getAttribute('data-filter');
+
+          tabs.forEach(function (btn) {
+            btn.setAttribute('aria-pressed', btn === tab ? 'true' : 'false');
+          });
+
+          cards.forEach(function (card) {
+            const category = card.getAttribute('data-category');
+            const show = filter === 'all' || category === filter;
+            card.style.display = show ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

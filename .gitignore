@@ -1,0 +1,15 @@
+# Секреты и окружение
+.env
+.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Внутренние файлы студии (не публиковать в открытый репозиторий портфолио!)
+data/
+.agents/
+AGENTS.md
+PROMPT_HANDOFF.md
+scripts/
+templates/

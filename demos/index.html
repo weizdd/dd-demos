@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфолио сайтов — Дима, Димитровград</title>
+  <meta name="description" content="Примеры одностраничных сайтов для локальных бизнесов Димитровграда: кофейни, цветочные салоны, детские клубы, автомойки и мебельные мастерские." />
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --accent: #2563EB;
+      --accent-dark: #1D4ED8;
+      --border: rgba(15, 23, 42, 0.10);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 40px 18px 64px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #EFF6FF;
+      color: var(--accent-dark);
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    h1 {
+      margin: 14px 0 10px;
+      font-size: 32px;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      margin: 0;
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .grid {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 680px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(37, 99, 235, 0.35);
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.07);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--muted);
+      background: #F1F5F9;
+      padding: 4px 10px;
+      border-radius: 999px;
+      align-self: flex-start;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 20px;
+      line-height: 1.25;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .open {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    footer {
+      margin-top: 36px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">Димитровград • Учебное портфолио</span>
+    <h1>Примеры сайтов для бизнесов Димитровграда</h1>
+    <p class="lead">
+      Быстрые мобильные сайты без лишних форм и тяжёлых скриптов — с картой проезда, графиком работы и прямыми кнопками связи.
+    </p>
+
+    <div class="grid">
+      <a class="card" href="./florentsiya-dd/">
+        <span class="tag">Цветы • 4 филиала</span>
+        <h2>Сеть салонов «FLORенция»</h2>
+        <p>Переключатель всех 4 филиалов на Яндекс Картах, каталог букетов и быстрая связь во ВКонтакте.</p>
+        <span class="open">Открыть демо →</span>
+      </a>
+
+      <a class="card" href="./mebel-sandal-dd/">
+        <span class="tag">Мебель на заказ</span>
+        <h2>Мебель «Сандал»</h2>
+        <p>Кухни, шкафы-купе и корпусная мебель в ТК «Кристалл», этапы заказа, замер и рассрочка.</p>
+        <span class="open">Открыть демо →</span>
+      </a>
+
+      <a class="card" href="./avtomoechnyy-kompleks-resurs-dd/">
+        <span class="tag">Автомойка и шиномонтаж</span>
+        <h2>Автомоечный комплекс «Ресурс»</h2>
+        <p>Мойка, детейлинг, химчистка, тонировка, шиномонтаж, зона ожидания и запись по телефону.</p>
+        <span class="open">Открыть демо →</span>
+      </a>
+
+      <a class="card" href="./kindervill-dd/">
+        <span class="tag">Детский клуб</span>
+        <h2>Детский клуб «KINDERВИЛЛЬ»</h2>
+        <p>Игровые зоны и детские дни рождения в ТРЦ «Прага» (3 этаж), фильтр форматов и ответы на вопросы.</p>
+        <span class="open">Открыть демо →</span>
+      </a>
+
+      <a class="card" href="./elit-flora-dd/">
+        <span class="tag">Цветы 24/7 • 2 филиала</span>
+        <h2>Салон цветов «Элит Флора»</h2>
+        <p>Два круглосуточных салона, переключатель точек с Telegram/MAX/телефоном и Яндекс Картой.</p>
+        <span class="open">Открыть демо →</span>
+      </a>
+
+      <a class="card" href="./kofeynya-leto-dd/">
+        <span class="tag">Кофейня</span>
+        <h2>Кофейня «Лето»</h2>
+        <p>Кофе, завтраки весь день и десерты на просп. Автостроителей, 76А, меню с фильтром и маршрут.</p>
+        <span class="open">Открыть демо →</span>
+      </a>
+    </div>
+
+    <footer>
+      Демонстрационные макеты для портфолио. Все сайты работают в РФ напрямую без VPN.
+    </footer>
+  </main>
+</body>
+</html>
