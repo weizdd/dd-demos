@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Автокомплекс «На Южном» — мойка, шиномонтаж, СТО и кафе в Димитровграде</title>
+  <meta
+    name="description"
+    content="Автокомплекс «На Южном» в Димитровграде (Мулловское шоссе, 31Б, у АЗС «Роснефть»). Автомойка до 3,1 м, легковой и грузовой шиномонтаж, СТО, развал-схождение и кафе с домашней кухней."
+  />
+
+  <!-- Open Graph для красивого превью в ВК, WhatsApp и Telegram -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Автокомплекс «На Южном» — Димитровград, Мулловское шоссе, 31Б" />
+  <meta
+    property="og:description"
+    content="Всё для водителя в одном месте: автомойка, химчистка, шиномонтаж, СТО, развал-схождение и кафе. Ориентир — АЗС «Роснефть»."
+  />
+
+  <!-- Структурированные данные LocalBusiness (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "Автокомплекс «На Южном»",
+    "description": "Автомойка (легковые и малотоннажные авто до 3,1 м), химчистка, стирка ковров, легковой и грузовой шиномонтаж, СТО, развал-схождение, почасовая аренда подъёмника и кафе в Димитровграде.",
+    "telephone": "+79020036892",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Димитровград",
+      "addressRegion": "Ульяновская область",
+      "streetAddress": "Мулловское шоссе, 31Б (у АЗС «Роснефть»)",
+      "postalCode": "433502",
+      "addressCountry": "RU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 54.219084,
+      "longitude": 49.555221
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.5",
+      "reviewCount": "30"
+    },
+    "sameAs": [
+      "https://vk.com/na_yujnom"
+    ]
+  }
+  </script>
+
+  <!-- 100% автономный локальный CSS без зарубежных CDN (работает в РФ без VPN) -->
+  <style>
+    :root {
+      --bg-page: #F5F6F8;
+      --bg-white: #FFFFFF;
+      --bg-dark: #15181F;
+      --bg-dark-card: #1F242E;
+      --bg-amber-soft: #FEF2E4;
+      --bg-slate-soft: #EBF0F5;
+      --bg-green-soft: #EAF5EE;
+      --ink-main: #161920;
+      --ink-muted: #4B5563;
+      --ink-soft: #6B7280;
+      --ink-on-dark: #F9FAFB;
+      --ink-on-dark-muted: #B8C0CC;
+      --accent-amber: #E67E22;
+      --accent-amber-dark: #C66410;
+      --accent-amber-bright: #F59E0B;
+      --accent-vk: #0077FF;
+      --accent-vk-dark: #005FD1;
+      --accent-green: #1E7E4C;
+      --border-light: rgba(22, 25, 32, 0.10);
+      --border-strong: rgba(22, 25, 32, 0.18);
+      --border-dark: rgba(255, 255, 255, 0.13);
+      --shadow-sm: 0 4px 16px rgba(22, 25, 32, 0.05);
+      --shadow-md: 0 14px 32px rgba(22, 25, 32, 0.08);
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 26px;
+      --radius-pill: 999px;
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--ink-main);
+      background-color: var(--bg-page);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+    }
+
+    h1, h2, h3, h4, p, ul, dl, dd, dt {
+      margin: 0;
+    }
+
+    ul {
+      padding: 0;
+      list-style: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    /* Шапка */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(21, 24, 31, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-dark);
+      color: var(--ink-on-dark);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--accent-amber), #C0392B);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(230, 126, 34, 0.28);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-size: 15.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      color: #FFFFFF;
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-on-dark-muted);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-on-dark-muted);
+    }
+
+    .nav-links a {
+      transition: color 0.16s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-amber-bright);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    /* Кнопки */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      border-radius: var(--radius-md);
+      border: 1.5px solid transparent;
+      transition: transform 0.14s ease, background-color 0.16s ease, border-color 0.16s ease;
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-sm {
+      padding: 9px 14px;
+      font-size: 13px;
+      border-radius: var(--radius-pill);
+    }
+
+    .btn-lg {
+      padding: 14px 20px;
+      font-size: 15px;
+      border-radius: 14px;
+    }
+
+    .btn-primary {
+      background: var(--accent-amber);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(230, 126, 34, 0.28);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-amber-dark);
+    }
+
+    .btn-vk {
+      background: var(--accent-vk);
+      color: #FFFFFF;
+      box-shadow: 0 8px 18px rgba(0, 119, 255, 0.22);
+    }
+
+    .btn-vk:hover {
+      background: var(--accent-vk-dark);
+    }
+
+    .btn-dark-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .btn-dark-ghost:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.30);
+    }
+
+    .btn-outline {
+      background: #FFFFFF;
+      color: var(--ink-main);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-amber-dark);
+      color: var(--accent-amber-dark);
+      background: var(--bg-amber-soft);
+    }
+
+    .btn-header-vk {
+      display: none;
+    }
+
+    /* Первый экран (Hero) */
+    .hero {
+      position: relative;
+      background: linear-gradient(155deg, #15181F 0%, #1F2532 62%, #191D26 100%);
+      color: var(--ink-on-dark);
+      padding: 30px 0 46px;
+      overflow: hidden;
+    }
+
+    .hero-glow {
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      top: -150px;
+      right: -130px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(230, 126, 34, 0.22) 0%, rgba(230, 126, 34, 0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      font-size: 12px;
+      font-weight: 700;
+      color: #F3F4F6;
+      white-space: nowrap;
+    }
+
+    .hero-badge .star {
+      color: var(--accent-amber-bright);
+    }
+
+    .hero-badge .sep {
+      color: rgba(255, 255, 255, 0.32);
+    }
+
+    .hero-title {
+      margin-top: 16px;
+      font-size: 31px;
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      color: #FFFFFF;
+    }
+
+    .hero-title .accent {
+      color: var(--accent-amber-bright);
+    }
+
+    .hero-lead {
+      margin-top: 14px;
+      font-size: 15.5px;
+      color: var(--ink-on-dark-muted);
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Панель быстрых телефонов 3 отделов в Hero */
+    .dept-panel {
+      background: var(--bg-dark-card);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-xl);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .dept-panel-head {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--accent-amber-bright);
+    }
+
+    .dept-card {
+      padding: 13px 15px;
+      border-radius: 15px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-dark);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .dept-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .dept-name {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .dept-hours {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      background: rgba(245, 158, 11, 0.16);
+      color: #FCD34D;
+    }
+
+    .dept-phones {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 2px;
+    }
+
+    .dept-phone-link {
+      font-size: 15px;
+      font-weight: 800;
+      color: #FFFFFF;
+      text-decoration: underline;
+      text-decoration-color: rgba(245, 158, 11, 0.50);
+      text-underline-offset: 3px;
+    }
+
+    .dept-phone-link:hover {
+      color: var(--accent-amber-bright);
+    }
+
+    .dept-phone-secondary {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-on-dark-muted);
+    }
+
+    .dept-phone-secondary:hover {
+      color: #FFFFFF;
+    }
+
+    .hero-address-bar {
+      padding: 11px 14px;
+      border-radius: 13px;
+      background: rgba(230, 126, 34, 0.12);
+      border: 1px solid rgba(230, 126, 34, 0.30);
+      font-size: 13px;
+      font-weight: 600;
+      color: #FDE6C4;
+    }
+
+    /* Секции */
+    .section {
+      padding: 46px 0;
+    }
+
+    .section-white {
+      background: var(--bg-white);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .section-head {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-amber-dark);
+    }
+
+    .section-title {
+      font-size: 25px;
+      font-weight: 800;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      color: var(--ink-main);
+    }
+
+    .section-desc {
+      font-size: 15px;
+      color: var(--ink-muted);
+      max-width: 640px;
+    }
+
+    /* Фильтр направлений */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .filter-btn {
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid var(--border-light);
+      background: #FFFFFF;
+      color: var(--ink-muted);
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent-amber);
+      color: var(--ink-main);
+    }
+
+    .filter-btn.is-active {
+      background: var(--bg-dark);
+      border-color: var(--bg-dark);
+      color: #FFFFFF;
+    }
+
+    /* Карточки услуг */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .service-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .service-card.is-hidden {
+      display: none;
+    }
+
+    .service-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .service-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .tone-amber { background: var(--bg-amber-soft); color: var(--accent-amber-dark); }
+    .tone-slate { background: var(--bg-slate-soft); color: var(--ink-main); }
+    .tone-green { background: var(--bg-green-soft); color: var(--accent-green); }
+
+    .service-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      color: var(--ink-muted);
+    }
+
+    .service-title {
+      margin-top: 14px;
+      font-size: 18.5px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--ink-main);
+    }
+
+    .service-text {
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .service-footer {
+      padding-top: 13px;
+      border-top: 1px dashed var(--border-strong);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .price-note {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+
+    .card-link {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--accent-amber-dark);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .card-link:hover {
+      text-decoration: underline;
+    }
+
+    .price-banner {
+      margin-top: 18px;
+      padding: 15px 18px;
+      border-radius: var(--radius-md);
+      background: var(--bg-amber-soft);
+      border: 1px solid rgba(230, 126, 34, 0.28);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--ink-main);
+    }
+
+    .price-banner .btn {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    /* Почему удобно (факты) */
+    .facts-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .fact-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .fact-badge {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .fact-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--ink-main);
+    }
+
+    .fact-desc {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    /* Блок про кафе и ожидание */
+    .cafe-banner {
+      margin-top: 26px;
+      background: var(--bg-dark);
+      color: #FFFFFF;
+      border-radius: var(--radius-xl);
+      padding: 24px 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .cafe-pill {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      background: rgba(245, 158, 11, 0.16);
+      color: #FCD34D;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .cafe-title {
+      margin-top: 10px;
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .cafe-desc {
+      margin-top: 8px;
+      font-size: 14.5px;
+      color: var(--ink-on-dark-muted);
+      max-width: 580px;
+    }
+
+    .cafe-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 820px;
+    }
+
+    .faq-item {
+      background: var(--bg-page);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 16px 18px;
+      background: transparent;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-main);
+    }
+
+    .faq-chevron {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      color: var(--accent-amber-dark);
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item.is-open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 18px 16px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .faq-item.is-open .faq-panel {
+      display: block;
+    }
+
+    /* Контакты и карта */
+    .contacts-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .contacts-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-xl);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .contact-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-row dt {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-soft);
+    }
+
+    .contact-row dd {
+      margin-top: 3px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-main);
+    }
+
+    .contact-sub {
+      display: block;
+      margin-top: 2px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .phones-box {
+      padding: 13px 14px;
+      border-radius: 14px;
+      background: var(--bg-page);
+      border: 1px solid var(--border-light);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .phones-box a {
+      font-weight: 800;
+      color: var(--ink-main);
+    }
+
+    .phones-box a:hover {
+      color: var(--accent-amber-dark);
+    }
+
+    .contact-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .map-card {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      background: var(--bg-slate-soft);
+      min-height: 330px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+    }
+
+    .map-frame {
+      width: 100%;
+      min-height: 330px;
+      border: 0;
+      display: block;
+    }
+
+    /* Футер */
+    .site-footer {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-light);
+      padding: 24px 0 32px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .demo-pill {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-page);
+      border: 1px solid var(--border-light);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+
+    /* Планшет и Десктоп */
+    @media (min-width: 640px) {
+      .container {
+        padding: 0 24px;
+      }
+
+      .btn-header-vk {
+        display: inline-flex;
+      }
+
+      .hero-title {
+        font-size: 40px;
+      }
+
+      .hero-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .facts-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .price-banner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .cafe-banner {
+        padding: 32px;
+      }
+
+      .cafe-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .hero {
+        padding: 50px 0 64px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 38px;
+      }
+
+      .hero-title {
+        font-size: 46px;
+      }
+
+      .section {
+        padding: 66px 0;
+      }
+
+      .section-title {
+        font-size: 32px;
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+
+      .facts-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .cafe-banner {
+        grid-template-columns: 1.35fr 0.65fr;
+        padding: 36px 40px;
+      }
+
+      .cafe-actions {
+        flex-direction: column;
+      }
+
+      .contacts-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 22px;
+      }
+
+      .map-card, .map-frame {
+        min-height: 440px;
+      }
+
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Шапка -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Автокомплекс На Южном — наверх">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <line x1="12" y1="3" x2="12" y2="9"></line>
+            <line x1="12" y1="15" x2="12" y2="21"></line>
+            <line x1="3" y1="12" x2="9" y2="12"></line>
+            <line x1="15" y1="12" x2="21" y2="12"></line>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">НА ЮЖНОМ</span>
+          <span class="brand-sub">Димитровград</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Навигация по сайту">
+        <a href="#services">Услуги</a>
+        <a href="#why">О комплексе</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты и карта</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://vk.com/na_yujnom"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-sm btn-dark-ghost btn-header-vk"
+        >
+          Группа ВК
+        </a>
+        <a href="tel:+79020036892" class="btn btn-sm btn-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Позвонить</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Первый экран (Hero) -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="star">★ 4.5</span>
+            <span class="sep">•</span>
+            <span>Яндекс Карты</span>
+            <span class="sep">•</span>
+            <span>У АЗС «Роснефть»</span>
+          </div>
+
+          <h1 class="hero-title">
+            Автокомплекс <span class="accent">«На Южном»</span> — мойка, шиномонтаж, СТО и&nbsp;кафе
+          </h1>
+
+          <p class="hero-lead">
+            Всё для водителя на одном заезде в Димитровграде (Мулловское шоссе, 31Б): мойка легковых и малотоннажных авто до 3,1 м, легковой и грузовой шиномонтаж, ремонт авто, развал-схождение и уютное кафе с домашней кухней.
+          </p>
+
+          <!-- Прямые кнопки связи без форм ПДн (152-ФЗ) -->
+          <div class="hero-actions">
+            <a href="tel:+79020036892" class="btn btn-lg btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>Записаться на мойку</span>
+            </a>
+
+            <a
+              href="https://vk.com/na_yujnom"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-lg btn-vk"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.162 18.994c.609 0 .858-.406.851-.915-.031-1.917.714-2.949 2.059-1.604 1.488 1.488 1.796 2.519 3.603 2.519h3.2c.808 0 1.126-.26 1.126-.668 0-.863-1.421-2.386-2.625-3.504-1.686-1.565-1.765-1.602-.313-3.486 1.801-2.339 4.157-5.336 2.073-5.336h-3.981c-.772 0-.828.435-1.103 1.083-.995 2.347-2.886 5.387-3.604 4.922-.751-.485-.407-2.406-.35-5.261.015-.754.011-1.271-1.141-1.539-.629-.145-1.241-.205-1.809-.205-2.273 0-3.841.953-2.95 1.119 1.571.293 1.42 3.692 1.054 5.16-.638 2.556-3.036-2.024-4.035-4.305-.241-.548-.315-.974-1.175-.974h-3.255c-.492 0-.787.16-.787.516 0 .602 2.96 6.72 5.786 9.77 2.756 2.975 5.48 2.708 7.376 2.708z"/>
+              </svg>
+              <span>Группа ВКонтакте</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Правая панель: прямые телефоны всех 3 отделов автокомплекса -->
+        <div class="dept-panel">
+          <div class="dept-panel-head">Прямые телефоны отделов</div>
+
+          <div class="dept-card">
+            <div class="dept-top">
+              <span class="dept-name">Автомойка и химчистка</span>
+              <span class="dept-hours">07:00–24:00</span>
+            </div>
+            <div class="dept-phones">
+              <a href="tel:+79020036892" class="dept-phone-link">+7 (902) 003-68-92</a>
+              <a href="tel:+78423591046" class="dept-phone-secondary">+7 (84235) 9-10-46</a>
+            </div>
+          </div>
+
+          <div class="dept-card">
+            <div class="dept-top">
+              <span class="dept-name">СТО и шиномонтаж</span>
+              <span class="dept-hours">24/7 / по звонку</span>
+            </div>
+            <div class="dept-phones">
+              <a href="tel:+79021239715" class="dept-phone-link">+7 (902) 123-97-15</a>
+              <a href="tel:+78423591274" class="dept-phone-secondary">+7 (84235) 9-12-74</a>
+            </div>
+          </div>
+
+          <div class="dept-card">
+            <div class="dept-top">
+              <span class="dept-name">Кафе «На Южном»</span>
+              <span class="dept-hours">08:00–23:00 (Пт–Сб до 01:00)</span>
+            </div>
+            <div class="dept-phones">
+              <a href="tel:+79041953828" class="dept-phone-link">+7 (904) 195-38-28</a>
+              <a href="tel:+79021238947" class="dept-phone-secondary">+7 (902) 123-89-47</a>
+            </div>
+          </div>
+
+          <div class="hero-address-bar">
+            г. Димитровград, Мулловское шоссе, 31Б (ориентир — АЗС «Роснефть»)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Услуги комплекса -->
+    <section id="services" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Все услуги на одном адресе</span>
+          <h2 class="section-title">Направления автокомплекса</h2>
+          <p class="section-desc">
+            Можно помыть машину, переобуть колёса, сделать развал-схождение или перекусить в кафе — без лишних переездов по городу.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Фильтр услуг автокомплекса">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Все услуги</button>
+          <button type="button" class="filter-btn" data-filter="wash" role="tab" aria-selected="false">Мойка и химчистка</button>
+          <button type="button" class="filter-btn" data-filter="tire" role="tab" aria-selected="false">Шиномонтаж и СТО</button>
+          <button type="button" class="filter-btn" data-filter="cafe" role="tab" aria-selected="false">Кафе и доп. услуги</button>
+        </div>
+
+        <div class="cards-grid" id="services-grid">
+          <article class="service-card" data-category="wash">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-amber" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                  </svg>
+                </span>
+                <span class="service-tag">Высота до 3,1 м</span>
+              </div>
+              <h3 class="service-title">Автомойка легковых и «Газелей»</h3>
+              <p class="service-text">
+                Бесконтактная и комплексная мойка кузова, мойка днища и двигателя, наномойка, горячий воск и покрытие «антидождь».
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Цена по классу авто • уточняйте на мойке</span>
+              <a href="tel:+79020036892" class="card-link">Позвонить на мойку →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="wash">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-slate" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                  </svg>
+                </span>
+                <span class="service-tag">Салон и кузов</span>
+              </div>
+              <h3 class="service-title">Химчистка и полировка</h3>
+              <p class="service-text">
+                Глубокая химчистка салона автомобиля, а также восстановительная полировка кузова и фар по предварительной записи.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Расчёт по состоянию авто</span>
+              <a href="tel:+79020036892" class="card-link">Уточнить стоимость →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="tire">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-amber" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <line x1="12" y1="3" x2="12" y2="9"></line>
+                    <line x1="12" y1="15" x2="12" y2="21"></line>
+                  </svg>
+                </span>
+                <span class="service-tag">Легковой и грузовой</span>
+              </div>
+              <h3 class="service-title">Шиномонтаж и ремонт дисков</h3>
+              <p class="service-text">
+                Переобувка легковых и грузовых авто, правка и сварка литых дисков, дошиповка, нарезка протектора, вулканизация и ремонт боковых порезов.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Уточняйте свободный бокс по телефону</span>
+              <a href="tel:+79021239715" class="card-link">Позвонить в шиномонтаж →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="tire">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-slate" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                  </svg>
+                </span>
+                <span class="service-tag">ВАЗ, УАЗ, ГАЗель, иномарки</span>
+              </div>
+              <h3 class="service-title">СТО, 3D развал-схождение и подъёмник</h3>
+              <p class="service-text">
+                Текущий и мелкосрочный ремонт, диагностика ходовой, 3D развал-схождение, ремонт стёкол, установка доп. оборудования и почасовая аренда подъёмника.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Точный расчёт после осмотра</span>
+              <a href="tel:+79021239715" class="card-link">Записаться в СТО →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="cafe">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-green" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                    <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                    <line x1="6" y1="1" x2="6" y2="4"></line>
+                    <line x1="10" y1="1" x2="10" y2="4"></line>
+                    <line x1="14" y1="1" x2="14" y2="4"></line>
+                  </svg>
+                </span>
+                <span class="service-tag">Мангал и кухня</span>
+              </div>
+              <h3 class="service-title">Кафе «На Южном» и банкеты</h3>
+              <p class="service-text">
+                Домашняя и восточная кухня, блюда на мангале, шурпа, лагман, манты. Уютные VIP-комнаты и проведение банкетов до 35 человек.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Бронь столиков и банкетов по телефону</span>
+              <a href="tel:+79041953828" class="card-link">Позвонить в кафе →</a>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="cafe">
+            <div>
+              <div class="service-top">
+                <span class="service-icon tone-green" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                    <line x1="7" y1="9" x2="17" y2="9"></line>
+                    <line x1="7" y1="13" x2="17" y2="13"></line>
+                  </svg>
+                </span>
+                <span class="service-tag">Доп. услуга</span>
+              </div>
+              <h3 class="service-title">Чистка и стирка ковров</h3>
+              <p class="service-text">
+                Бережная мойка и чистка домашних ковров на оборудовании автомоечного комплекса — удобно завезти по пути.
+              </p>
+            </div>
+            <div class="service-footer">
+              <span class="price-note">Цена за м² — уточняйте у администратора</span>
+              <a href="tel:+79020036892" class="card-link">Уточнить условия →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="price-banner">
+          <div>
+            <strong>Пример блока — сюда можно поставить ваш актуальный прайс-лист</strong> (на мойку, шиномонтаж, развал и меню кафе) и реальные фото боксов.
+          </div>
+          <a href="https://vk.com/na_yujnom" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+            Группа ВК
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Почему удобно (факты) -->
+    <section id="why" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Преимущества комплекса</span>
+          <h2 class="section-title">Удобный заезд прямо с Мулловского шоссе</h2>
+        </div>
+
+        <div class="facts-grid">
+          <div class="fact-card">
+            <span class="fact-badge tone-amber">4 в 1</span>
+            <h3 class="fact-title">Всё в одном месте</h3>
+            <p class="fact-desc">Автомойка, шиномонтаж, автосервис и полноценное кафе на одной территории — экономия времени для водителей.</p>
+          </div>
+
+          <div class="fact-card">
+            <span class="fact-badge tone-slate">До 3,1 метра</span>
+            <h3 class="fact-title">Не только легковушки</h3>
+            <p class="fact-desc">Моем малотоннажные авто и «Газели», а шиномонтаж обслуживает и легковой, и грузовой транспорт.</p>
+          </div>
+
+          <div class="fact-card">
+            <span class="fact-badge tone-green">Зона ожидания</span>
+            <h3 class="fact-title">Wi-Fi, ТВ и горячая еда</h3>
+            <p class="fact-desc">Не нужно мёрзнуть у бокса — пока машина на мойке или ремонте, можно пообедать в кафе и отдохнуть с Wi-Fi и ТВ.</p>
+          </div>
+
+          <div class="fact-card">
+            <span class="fact-badge tone-amber">У АЗС «Роснефть»</span>
+            <h3 class="fact-title">Понятный ориентир</h3>
+            <p class="fact-desc">Мулловское шоссе, 31Б — легко заехать и жителям города, и транзитным водителям на выезде/въезде.</p>
+          </div>
+        </div>
+
+        <!-- Выделенный блок про кафе и зону ожидания -->
+        <div class="cafe-banner">
+          <div>
+            <span class="cafe-pill">Кафе «На Южном»</span>
+            <h3 class="cafe-title">Пока обслуживают машину — пообедайте горячим шашлыком или шурпой</h3>
+            <p class="cafe-desc">
+              В кафе при комплексе готовят блюда домашней и восточной кухни, есть Wi-Fi, отдельные VIP-комнаты и зал для банкетов до 35 человек.
+            </p>
+          </div>
+          <div class="cafe-actions">
+            <a href="tel:+79041953828" class="btn btn-lg btn-primary">
+              Кафе: +7 (904) 195-38-28
+            </a>
+            <a href="https://vk.com/na_yujnom" target="_blank" rel="noopener noreferrer" class="btn btn-lg btn-dark-ghost">
+              Новости и фото в ВК
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Частые вопросы -->
+    <section id="faq" class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Перед заездом</span>
+          <h2 class="section-title">Частые вопросы водителей</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Как лучше — приезжать в живую очередь или записываться?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              В часы пик и сезон переобувки лучше позвонить заранее в нужный отдел — администратор подскажет загрузку боксов и запишет на ближайшее свободное время.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Поместится ли высокий автомобиль или «Газель» на мойку?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              Да, автомойка принимает легковые и малотоннажные автомобили высотой до 3,1 метра. Уточнить свободный бокс можно по телефону +7 (902) 003-68-92.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Как вас найти на Мулловском шоссе?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-panel">
+              Адрес: г. Димитровград, Мулловское шоссе, 31Б, ориентир — автозаправка «Роснефть». Ниже есть интерактивная Яндекс Карта и кнопка быстрого маршрута.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты и Яндекс Карта -->
+    <section id="contacts" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Контакты и проезд</span>
+          <h2 class="section-title">Адрес, телефоны отделов и карта</h2>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contacts-card">
+            <dl class="contact-rows">
+              <div class="contact-row">
+                <dt>Адрес автокомплекса</dt>
+                <dd>
+                  г. Димитровград, Мулловское шоссе, 31Б
+                  <span class="contact-sub">Ориентир: рядом с АЗС «Роснефть»</span>
+                </dd>
+              </div>
+
+              <div class="contact-row">
+                <dt>Режим работы</dt>
+                <dd>
+                  Мойка: 07:00–24:00 • СТО/шиномонтаж: 24/7
+                  <span class="contact-sub">Кафе: Пн–Чт, Вс 08:00–23:00 • Пт–Сб 08:00–01:00</span>
+                </dd>
+              </div>
+
+              <div class="contact-row">
+                <dt>Телефоны по направлениям</dt>
+                <dd>
+                  <div class="phones-box">
+                    <div>Мойка: <a href="tel:+79020036892">+7 (902) 003-68-92</a>, <a href="tel:+78423591046">+7 (84235) 9-10-46</a></div>
+                    <div>СТО / шиномонтаж: <a href="tel:+79021239715">+7 (902) 123-97-15</a>, <a href="tel:+78423591274">+7 (84235) 9-12-74</a></div>
+                    <div>Кафе: <a href="tel:+79041953828">+7 (904) 195-38-28</a>, <a href="tel:+79021238947">+7 (902) 123-89-47</a></div>
+                  </div>
+                </dd>
+              </div>
+
+              <div class="contact-row">
+                <dt>Официальная группа ВКонтакте</dt>
+                <dd>
+                  <a href="https://vk.com/na_yujnom" target="_blank" rel="noopener noreferrer" class="card-link">
+                    vk.com/na_yujnom →
+                  </a>
+                </dd>
+              </div>
+            </dl>
+
+            <div class="contact-btns">
+              <a href="tel:+79020036892" class="btn btn-lg btn-primary">
+                Позвонить на автомойку
+              </a>
+              <a
+                href="https://vk.com/na_yujnom"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-lg btn-vk"
+              >
+                Открыть группу ВКонтакте
+              </a>
+              <a
+                href="https://yandex.ru/maps/?rtext=~54.219084,49.555221"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-lg btn-outline"
+              >
+                Построить маршрут в Яндекс Картах
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              class="map-frame"
+              title="Автокомплекс На Южном на Яндекс Картах"
+              src="https://yandex.ru/map-widget/v1/?ll=49.555221%2C54.219084&z=16&pt=49.555221%2C54.219084%2Cpm2rdm"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Футер -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Автокомплекс «На Южном»</strong> • г. Димитровград, Мулловское шоссе, 31Б
+      </div>
+      <div class="demo-pill">
+        Демонстрационный прототип сайта
+      </div>
+    </div>
+  </footer>
+
+  <!-- Минимум vanilla JS: фильтр услуг и аккордеон вопросов -->
+  <script>
+    (function () {
+      var filterButtons = document.querySelectorAll(".filter-btn");
+      var serviceCards = document.querySelectorAll(".service-card");
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var selected = btn.getAttribute("data-filter");
+          filterButtons.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle("is-active", active);
+            b.setAttribute("aria-selected", active ? "true" : "false");
+          });
+          serviceCards.forEach(function (card) {
+            var cat = card.getAttribute("data-category");
+            var show = selected === "all" || cat === selected;
+            card.classList.toggle("is-hidden", !show);
+          });
+        });
+      });
+
+      var faqTriggers = document.querySelectorAll(".faq-trigger");
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener("click", function () {
+          var item = trigger.closest(".faq-item");
+          var isOpen = item.classList.contains("is-open");
+
+          document.querySelectorAll(".faq-item").forEach(function (el) {
+            el.classList.remove("is-open");
+            var t = el.querySelector(".faq-trigger");
+            if (t) t.setAttribute("aria-expanded", "false");
+          });
+
+          if (!isOpen) {
+            item.classList.add("is-open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
