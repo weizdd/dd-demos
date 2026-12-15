@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#fcfaf3">
+  <title>Coffee Green — кофе и завтраки весь день в Димитровграде</title>
+  <meta name="description" content="Две кофейни Coffee Green в Димитровграде на Гагарина, 18Б и Свирской, 47. Меню, часы работы, предзаказ, доставка и аренда зала.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Coffee Green — кофе и завтраки весь день">
+  <meta property="og:description" content="Меню и адреса двух кофеен в Димитровграде. Демонстрационная версия сайта.">
+  <meta property="og:url" content="https://weizdd.github.io/dd-demos/coffee-green-dd/">
+  <meta property="og:image" content="https://weizdd.github.io/dd-demos/coffee-green-dd/assets/breakfast.webp">
+  <meta property="og:image:alt" content="Капучино в зелёной чашке и тост с авокадо">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/breakfast.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <noscript><style>.hours,button.burger{display:none!important}.locations article+article{margin-top:42px}</style></noscript>
+  <script src="site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["LocalBusiness", "CafeOrCoffeeShop"],
+        "name": "Coffee Green на Гагарина",
+        "address": {"@type": "PostalAddress", "addressLocality": "Димитровград", "streetAddress": "ул. Гагарина, 18Б", "addressCountry": "RU"},
+        "geo": {"@type": "GeoCoordinates", "latitude": 54.217125, "longitude": 49.626134},
+        "telephone": "+79041898031",
+        "openingHours": ["Mo-Fr 08:00-19:00", "Sa 09:00-16:00", "Su 11:00-19:00"],
+        "hasMap": "https://yandex.ru/maps/org/coffee_green/176225237302/",
+        "hasMenu": "https://yandex.ru/maps/org/coffee_green/176225237302/menu/"
+      },
+      {
+        "@type": ["LocalBusiness", "CafeOrCoffeeShop"],
+        "name": "Coffee Green на Свирской",
+        "address": {"@type": "PostalAddress", "addressLocality": "Димитровград", "streetAddress": "ул. Свирская, 47", "addressCountry": "RU"},
+        "geo": {"@type": "GeoCoordinates", "latitude": 54.221634, "longitude": 49.574164},
+        "telephone": "+79378898036",
+        "openingHours": ["Mo-Fr 07:30-20:00", "Sa 08:30-16:00", "Su 11:00-20:00"],
+        "hasMap": "https://yandex.ru/maps/org/coffee_green/63756011767/",
+        "hasMenu": "https://yandex.ru/maps/org/coffee_green/63756011767/menu/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M6 3H4a2 2 0 0 0-2 2c.7 9 8 16.4 17 17a2 2 0 0 0 2-2v-3a2 2 0 0 0-1.6-2l-3.1-.8a2 2 0 0 0-1.9.5L13 16a16 16 0 0 1-5-5l1.3-1.4a2 2 0 0 0 .5-2l-1-3A2 2 0 0 0 7 3Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l3.5 2"/></symbol>
+    <symbol id="nav" viewBox="0 0 24 24"><path d="m21 3-8 18-2-8-8-2Z"/></symbol>
+  </svg>
+
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/mark.svg" width="48" height="46" alt="">Coffee Green</a>
+      <nav id="navigation" aria-label="Разделы сайта">
+        <a href="#menu">Меню</a>
+        <a href="#cafes">Кофейни</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#room">Аренда зала</a>
+      </nav>
+      <div class="actions">
+        <a href="#cafes" class="city"><svg class="icon"><use href="#pin"/></svg>Димитровград</a>
+        <a href="#cafes" class="btn phone-btn" data-call aria-haspopup="dialog"><svg class="icon"><use href="#phone"/></svg>Позвонить</a>
+        <button class="burger" aria-controls="navigation" aria-expanded="false" aria-label="Открыть навигацию">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <!-- TODO: заменить на реальные фото клиента -->
+      <img class="hero-img" src="assets/breakfast.webp" fetchpriority="high" width="1960" height="802" alt="">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <svg width="40" height="26" viewBox="0 0 44 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M3 22h38m-29 4h20M12 21a10 10 0 0 1 20 0M22 2v5M9 7l4 4m22-4-4 4M3 15l4 1m34-1-4 1"/>
+            </svg>
+            <span>Две кофейни в Димитровграде</span>
+          </div>
+          <h1 id="headline">Кофе и завтраки<br><em>весь день<svg viewBox="0 0 345 19" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M2 14C96-1 253-3 341 10c6 1 4 4-2 4C212 6 128 9 6 18c-6 1-8-2-4-4Z"/>
+          </svg></em></h1>
+          <p>Загляните на капучино и тост с авокадо.<br> Даже если ваше утро начинается в три дня.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#menu">Смотреть меню<svg class="icon down"><use href="#arrow"/></svg></a>
+            <a class="btn outline" href="#cafes"><svg class="icon"><use href="#pin"/></svg>Наши кофейни</a>
+          </div>
+        </div>
+        <img class="stamp" src="assets/seal.svg" width="138" height="138" alt="">
+      </div>
+    </section>
+
+    <div class="hours">
+      <div class="wrap hours-inner">
+        <div class="today"><svg class="icon"><use href="#clock"/></svg><span>Сегодня</span></div>
+        <a href="#cafes" data-location="0"><b>Гагарина, 18Б</b> <span>График работы</span><svg class="icon diagonal"><use href="#arrow"/></svg></a>
+        <a href="#cafes" data-location="1"><b>Свирская, 47</b> <span>График работы</span><svg class="icon diagonal"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+
+    <section class="wrap block" id="menu" aria-labelledby="menu-title">
+      <div class="section-head">
+        <h2 id="menu-title">Наше меню</h2>
+        <a class="text-link" href="https://yandex.ru/maps/org/coffee_green/176225237302/menu/" target="_blank" rel="noopener noreferrer">Полное меню<svg class="icon diagonal"><use href="#arrow"/></svg></a>
+      </div>
+      <!-- TODO: заменить на реальные фото клиента -->
+      <div class="categories">
+        <a href="#drinks" data-menu="drinks"><span class="photo"></span><span class="caption">Кофе и напитки<svg class="icon"><use href="#arrow"/></svg></span></a>
+        <a href="#breakfast" data-menu="breakfast"><span class="photo"></span><span class="caption">Завтраки<svg class="icon"><use href="#arrow"/></svg></span></a>
+        <a href="#sandwiches" data-menu="sandwiches"><span class="photo"></span><span class="caption">Сэндвичи<svg class="icon"><use href="#arrow"/></svg></span></a>
+        <a href="#sweets" data-menu="sweets"><span class="photo"></span><span class="caption">Сырники и блины<svg class="icon"><use href="#arrow"/></svg></span></a>
+      </div>
+      <div class="price-lists">
+        <section id="drinks">
+          <h3>Кофе и напитки</h3>
+          <ul>
+            <li><span>Капучино<small>200&nbsp;мл</small></span><b>209 ₽</b></li>
+            <li><span>Айс-латте<small>300&nbsp;мл</small></span><b>239 ₽</b></li>
+            <li><span>Капучино «Шоколадный пирог»<small>200&nbsp;мл</small></span><b>279 ₽</b></li>
+            <li><span>Латте «Малиновый поцелуй»<small>300&nbsp;мл</small></span><b>299 ₽</b></li>
+            <li><span>Раф «Нежный арахис»<small>300&nbsp;мл</small></span><b>319 ₽</b></li>
+            <li><span>Какао с маршмеллоу «Пухлый кролик»<small>200&nbsp;мл</small></span><b>249 ₽</b></li>
+          </ul>
+        </section>
+        <section id="breakfast">
+          <h3>Завтраки</h3>
+          <ul>
+            <li><span>Тост с авокадо и яйцом<small>Сливочный сыр, салат, кунжут и бальзамический соус</small></span><b>349 ₽</b></li>
+            <li><span>Блинчики и кофе<small>Два блинчика с топингом на выбор</small></span><b>329 ₽</b></li>
+            <li><span>Каша дня и кофе<small>С тостом и джемом</small></span><b>329 ₽</b></li>
+            <li><span>Сэндвич с ветчиной и кофе<small>Американо, капучино или латте, 300&nbsp;мл</small></span><b>429 ₽</b></li>
+            <li><span>Глазунья из двух яиц<small>С тостом, салатом и томатами черри</small></span><b>209 ₽</b></li>
+          </ul>
+        </section>
+        <section id="sandwiches">
+          <h3>Сэндвичи</h3>
+          <ul>
+            <li><span>Клаб-сэндвич с курицей<small>Бекон, сыр, помидор, маринованный огурец и салат</small></span><b>419 ₽</b></li>
+            <li><span>С сёмгой<small>Сливочный сыр и свежий огурец</small></span><b>419 ₽</b></li>
+            <li><span>С тунцом<small>Огурец, салат и соус</small></span><b>329 ₽</b></li>
+            <li><span>Горячий сэндвич с яйцом<small>Омлет, бекон, сыр, помидор и салат</small></span><b>409 ₽</b></li>
+          </ul>
+        </section>
+        <section id="sweets">
+          <h3>Сырники и блины</h3>
+          <ul>
+            <li><span>Сырники<small>Три штуки, варенье и сметана</small></span><b>369 ₽</b></li>
+            <li><span>Блин «Малиновый чизкейк»<small>Творожный сыр, малиновое варенье и сахарная пудра</small></span><b>269 ₽</b></li>
+            <li><span>Блин с бананом и сливочным кремом<small>С шоколадным топингом и кедровыми орешками</small></span><b>259 ₽</b></li>
+            <li><span>Блин с творогом<small>Со сметаной и ванильным сахаром</small></span><b>259 ₽</b></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <section class="cafes block" id="cafes" aria-labelledby="cafes-title">
+      <div class="wrap">
+        <h2 id="cafes-title">Наши кофейни</h2>
+        <div class="locations">
+          <div class="locations-info">
+            <div class="switch" hidden role="group" aria-label="Адрес кофейни">
+              <button type="button" aria-pressed="true" aria-controls="gagarina">Гагарина, 18Б</button>
+              <button type="button" aria-pressed="false" aria-controls="svirskaya">Свирская, 47</button>
+            </div>
+            <article id="gagarina" data-coords="49.626134,54.217125">
+              <h3>ул. Гагарина, 18Б</h3>
+              <p>Димитровград, ТЦ «Сквер»</p>
+              <a class="rating" href="https://yandex.ru/maps/org/coffee_green/176225237302/reviews/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span> 5,0 на Яндекс Картах</a>
+              <dl><dt>Пн — Пт</dt><dd>08:00–19:00</dd><dt>Суббота</dt><dd>09:00–16:00</dd><dt>Воскресенье</dt><dd>11:00–19:00</dd></dl>
+              <a class="number" href="tel:+79041898031"><svg class="icon"><use href="#phone"/></svg>+7 (904) 189-80-31</a>
+              <div class="directions">
+                <a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~54.217125,49.626134"><svg class="icon"><use href="#nav"/></svg>Построить маршрут</a>
+                <a class="text-link" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/org/coffee_green/176225237302/">Открыть в Яндекс Картах<svg class="icon diagonal"><use href="#arrow"/></svg></a>
+              </div>
+            </article>
+            <article id="svirskaya" data-coords="49.574164,54.221634">
+              <h3>ул. Свирская, 47</h3>
+              <p>Димитровград, вход со стороны «Ленты»</p>
+              <a class="rating" href="https://yandex.ru/maps/org/coffee_green/63756011767/reviews/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span> 5,0 на Яндекс Картах</a>
+              <dl><dt>Пн — Пт</dt><dd>07:30–20:00</dd><dt>Суббота</dt><dd>08:30–16:00</dd><dt>Воскресенье</dt><dd>11:00–20:00</dd></dl>
+              <a class="number" href="tel:+79378898036"><svg class="icon"><use href="#phone"/></svg>+7 (937) 889-80-36</a>
+              <div class="directions">
+                <a class="btn" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/?rtext=~54.221634,49.574164"><svg class="icon"><use href="#nav"/></svg>Построить маршрут</a>
+                <a class="text-link" target="_blank" rel="noopener noreferrer" href="https://yandex.ru/maps/org/coffee_green/63756011767/">Открыть в Яндекс Картах<svg class="icon diagonal"><use href="#arrow"/></svg></a>
+              </div>
+            </article>
+            <small>В праздники и выходные уточняйте часы работы по телефону.</small>
+          </div>
+          <iframe loading="lazy" title="Coffee Green на Гагарина, 18Б — Яндекс Карты" src="https://yandex.ru/map-widget/v1/?ll=49.626134,54.217125&amp;z=17&amp;pt=49.626134,54.217125,pm2dgm"></iframe>
+        </div>
+      </div>
+    </section>
+    <div class="services">
+      <div class="wrap split">
+        <section id="delivery">
+          <svg class="drawing" viewBox="0 0 80 70" aria-hidden="true">
+            <path d="m33 23 5 36q11 4 24 0l6-36ZM30 22q0-5 3-7h35l3 7ZM36 15l2-6 25-.5 2 6M34 30h33m-31 20h27M8 32h17M3 40h19m-7 8h12"/>
+            <path d="M50 46c-6-4-9-9-5-11 2-1 4 0 5 2 3-4 7-3 7 1s-5 7-7 8Z"/>
+          </svg>
+          <h2>Доставка и самовывоз</h2>
+          <p>Выберите кофейню и позвоните, чтобы заказать домой или забрать по пути. Заказ можно оформить и в приложении Coffee&nbsp;Green.</p>
+          <a class="btn light" href="#cafes" data-call aria-haspopup="dialog">Заказать по телефону<svg class="icon"><use href="#phone"/></svg></a>
+          <div class="stores">
+            <a class="text-link" href="https://apps.apple.com/ru/app/coffee-green/id1659053337" target="_blank" rel="noopener noreferrer">App Store<svg class="icon diagonal"><use href="#arrow"/></svg></a>
+            <a class="text-link" href="https://www.rustore.ru/catalog/app/com.yumasoft.ypos.coffeegreen.customer" target="_blank" rel="noopener noreferrer">RuStore<svg class="icon diagonal"><use href="#arrow"/></svg></a>
+          </div>
+        </section>
+        <section id="room">
+          <svg class="drawing" viewBox="0 0 80 70" aria-hidden="true">
+            <path d="M11 57q28 2 58 0M16 57V34c2-9 47-8 48 0v23M16 35c1 13 9 12 12 5 4 15 13 10 14 2 7 9 11 7 12-3 4 6 8 7 10-3M36 32V19h8v13h-8ZM40 16c-7-2 0-10 1-12 1 6 6 11-1 12ZM12 10l5 8M6 23l7 2M65 10l-6 8M71 23l-6 2"/>
+          </svg>
+          <h2>Зал на Свирской</h2>
+          <p>В отдельном зале — стол на 10&nbsp;гостей, детский столик и настольные игры. На праздник можно принести свою еду и напитки.</p>
+          <a class="btn light" href="tel:+79278134050">Забронировать зал<svg class="icon"><use href="#phone"/></svg></a>
+          <a class="room-phone" href="tel:+79278134050">+7 (927) 813-40-50</a>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="assets/mark.svg" width="48" height="46" alt="">Coffee Green</a>
+      <div class="social">
+        <a class="text-link" href="https://vk.com/dd_coffeegreen" target="_blank" rel="noopener noreferrer">ВКонтакте<svg class="icon diagonal"><use href="#arrow"/></svg></a>
+        <a class="text-link" href="https://t.me/dd_greencup" target="_blank" rel="noopener noreferrer">Telegram<svg class="icon diagonal"><use href="#arrow"/></svg></a>
+      </div>
+      <small>Демонстрационный прототип сайта<br>Изображения созданы с помощью ИИ</small>
+    </div>
+  </footer>
+
+  <dialog id="calls" aria-labelledby="call-title">
+    <button class="close" type="button" aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button>
+    <h3 id="call-title">Куда позвонить?</h3>
+    <a class="call-option" href="tel:+79041898031"><span>Гагарина, 18Б<small>+7 (904) 189-80-31</small></span><svg class="icon"><use href="#phone"/></svg></a>
+    <a class="call-option" href="tel:+79378898036"><span>Свирская, 47<small>+7 (937) 889-80-36</small></span><svg class="icon"><use href="#phone"/></svg></a>
+    <a class="call-option" href="tel:+79278134050"><span>Бронь зала на Свирской<small>+7 (927) 813-40-50</small></span><svg class="icon"><use href="#phone"/></svg></a>
+  </dialog>
+  <dialog id="prices" aria-label="Меню кофейни">
+    <button class="close" type="button" aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button>
+    <div class="current-list"></div>
+    <small>Цены по меню на Яндекс Картах. Уточните наличие и стоимость при заказе.</small>
+    <a class="btn" href="#cafes" data-call aria-haspopup="dialog">Заказать по телефону<svg class="icon"><use href="#phone"/></svg></a>
+  </dialog>
+</body>
+</html>

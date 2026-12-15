@@ -1,0 +1,28 @@
+<svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path d="M25 80a55 55 0 0 1 110 0" id="top"/>
+    <path d="M15 80a65 65 0 0 0 130 0" id="bottom"/>
+    <path id="ray" d="M0-6Q.6-.6 5 0 1 .6 0 6-.6.7-5 0-.8-.8 0-6"/>
+  </defs>
+  <g transform="rotate(13 80 80)">
+  <g fill="#fff6e3">
+    <circle cx="80" cy="80" r="76"/>
+    <path id="rim" d="M80 5q6-7 12 .95l-12 15q-6-10-12-15 6-7.95 12-.95Z"/>
+    <g id="quarter"><use href="#rim" transform="rotate(18 80 80)"/><use href="#rim" transform="rotate(36 80 80)"/><use href="#rim" transform="rotate(54 80 80)"/><use href="#rim" transform="rotate(72 80 80)"/><use href="#rim" transform="rotate(90 80 80)"/></g>
+    <use href="#quarter" transform="rotate(90 80 80)"/><use href="#quarter" transform="rotate(180 80 80)"/><use href="#quarter" transform="rotate(270 80 80)"/>
+  </g>
+  <g fill="#174632" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle">
+    <text font-size="15.3" letter-spacing="2"><textPath href="#top" startOffset="50%">COFFEE GREEN</textPath></text>
+    <text font-size="13.8" letter-spacing="1.8"><textPath href="#bottom" startOffset="50%">ДИМИТРОВГРАД</textPath></text>
+    <use href="#ray" x="19" y="81"/><use href="#ray" x="141" y="81"/>
+    <circle cx="80" cy="80" r="47" fill="none" stroke="#174632" stroke-width="1.1"/>
+    <g stroke="#174632" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M49 73q26 3 53 0c-.5 21-10 33-27 33-16 0-25-13-26-33Zm53 4c18-9 20 13-5 16M50 106q28 8 56 0"/>
+      <path d="M65 66c-8-7 7-10 1-18M77 67c-7-8 8-11 2-23M89 66c-5-6 7-9 3-16" stroke-width="2.8"/>
+      <path d="M70 94q4 6 10 0" stroke-width="2.6"/>
+    </g>
+    <ellipse cx="65" cy="86" rx="2.1" ry="3.4"/><ellipse cx="85" cy="86" rx="2.1" ry="3.4"/>
+    <use href="#ray" x="48" y="58"/><use href="#ray" x="108" y="61"/>
+  </g>
+  </g>
+</svg>
